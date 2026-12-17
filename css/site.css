@@ -1337,9 +1337,12 @@ a.lang-menu__item:active { opacity: .6; }
    Without JS / reduced motion: the same screen, static. New dividers reuse these classes. */
 .chapter {
   position: relative; isolation: isolate; overflow: hidden;
-  height: 100svh; min-height: 560px; background: var(--bg-dark);
+  height: 100svh; height: 100lvh;   /* the screen with the browser bars hidden, so no gap opens under it on phones */
+  min-height: 560px; background: var(--bg-dark);
 }
-.chapter__photo, .chapter__photo img { position: absolute; inset: 0; width: 100%; height: 100%; }
+/* The photo is 8% taller than the screen, hanging above it, so its 6% settle during the page turn never uncovers the top. */
+.chapter__photo { position: absolute; inset: -8% 0 0 0; }
+.chapter__photo img { position: absolute; inset: 0; width: 100%; height: 100%; }
 .chapter__photo img { object-fit: cover; object-position: 50% 50%; }
 /* Shade behind the name, so white text stays readable on the photo (top-left dark, fading out). */
 .chapter__shade {
