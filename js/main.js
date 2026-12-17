@@ -656,8 +656,58 @@ if (typeof gsap === 'undefined' || typeof SplitText === 'undefined' || typeof Sc
           .to(section.querySelector('.ch__inner'), { y: () => -0.1 * window.innerHeight, duration: 1 }, 0)
           .to(section.querySelectorAll('.ch__art'), { y: () => 0.06 * window.innerHeight, duration: 1 }, 0);
       }
+
+      // A chapter divider right after this chapter (Evidence after Research, owner 2026-12-17) slides up over it
+      // during the page turn above; its own pin is created here, before the next chapter's triggers: page order.
+      const after = (section.parentElement.classList.contains('pin-spacer') ? section.parentElement : section).nextElementSibling;   // a pinned chapter sits in GSAP's pin-spacer
+      if (after && after.classList.contains('chapter')) cleanups.push(chapterDivider(after));
     });
     return () => cleanups.forEach((f) => f());
+  }
+
+  // ---------- Chapter divider (owner's concept, 2026-12-17), shared by Education and Literacy ----------
+  // As the divider arrives (top 45%, once): the photo settles from a slight zoom, the name rises out of its mask,
+  // the wave and dots rise into place. Then it pins for 1.6 screens: 0.6 of hold, then 1 screen in which the next
+  // section slides up over it (that section starts one screen higher: negative margin, set here before every
+  // refresh) while the name drifts up 10% and the photo settles 6%. One pin only: the next section overlaps by
+  // margin, the Queen's method (never pin an element twice). Returns a cleanup for the matchMedia revert.
+  function chapterDivider(divider) {
+    if (!divider) return () => {};
+    const H = () => window.innerHeight;
+    const next = divider.nextElementSibling;
+    const overlap = () => gsap.set(next, { marginTop: -H() });
+    ScrollTrigger.addEventListener('refreshInit', overlap);
+    overlap();
+
+    const enter = { trigger: divider, start: 'top 45%', once: true };
+    gsap.fromTo(divider.querySelector('.chapter__photo img'), { scale: 1.12 }, { scale: 1, duration: 2, ease: 'power2.out', scrollTrigger: enter });
+    gsap.fromTo(divider.querySelector('.chapter__art'), { yPercent: 18 }, { yPercent: 0, duration: 1.3, ease: 'power3.out', delay: 0.35, scrollTrigger: enter });
+    gsap.fromTo(divider.querySelector('.chapter__dots'), { autoAlpha: 0 }, { autoAlpha: 1, duration: 1.2, ease: 'power2.out', delay: 0.55, scrollTrigger: enter });
+    const split = SplitText.create(divider.querySelectorAll('.chapter__title > span'), {
+      type: 'lines',
+      mask: 'lines',
+      autoSplit: true,
+      onSplit(self) {
+        return gsap.fromTo(self.lines, { yPercent: 110 },
+          { yPercent: 0, duration: 1, stagger: 0.12, ease: 'power4.out', delay: 0.2, scrollTrigger: { ...enter } });
+      },
+    });
+    gsap.timeline({
+      defaults: { ease: 'none' },
+      scrollTrigger: {
+        trigger: divider, start: 'top top', end: () => '+=' + Math.round(H() * 1.6),
+        pin: true, scrub: true, invalidateOnRefresh: true,
+      },
+    })
+      .to({}, { duration: 0.6 })
+      .to(divider.querySelector('.chapter__inner'), { y: () => -0.1 * H(), duration: 1 }, 0.6)
+      .to(divider.querySelector('.chapter__photo'), { y: () => 0.06 * H(), duration: 1 }, 0.6);
+
+    return () => {
+      ScrollTrigger.removeEventListener('refreshInit', overlap);
+      gsap.set(next, { clearProps: 'marginTop' });
+      split.revert();
+    };
   }
 
   // ---------- Page turn (CLAUDE.md "Scroll patterns" 1), shared ----------
@@ -861,9 +911,15 @@ if (typeof gsap === 'undefined' || typeof SplitText === 'undefined' || typeof Sc
       // element twice made later triggers lose the reveal's 1.3-screen spacing): the reveal pin is one screen
       // longer instead, and the CEO letter starts one screen higher, so it scrolls up over the pinned section
       // during that last screen. Set before every refresh, so it follows the window height.
-      const ceoOverlap = () => gsap.set('.ceo', { marginTop: -window.innerHeight });
+      // Since 2026-12-17 the Education chapter divider sits between them: the divider takes this role (it starts one
+      // screen higher); chapterDivider() then does the same for the CEO letter over the divider's own pin.
+      const divider = document.querySelector('.chapter--education');
+      const ceoOverlap = () => gsap.set(divider || '.ceo', { marginTop: -window.innerHeight });
       ScrollTrigger.addEventListener('refreshInit', ceoOverlap);
       ceoOverlap();
+
+      // Chapter divider: Education (CLAUDE.md "Chapter dividers"): slides over the held Queen (negative margin, above).
+      const educationCleanup = chapterDivider(divider);
 
       // Transition: CEO letter → 2026 at a glance (follows the scroll), the same calm page turn as the cover.
       // When the letter's end is on screen (signature 64px above the bottom), the section holds still for one
@@ -966,7 +1022,9 @@ if (typeof gsap === 'undefined' || typeof SplitText === 'undefined' || typeof Sc
       // (negative margin): it slides up over the still card and READ's plain background. B = how far READ's
       // bottom is from the screen's top when the carousel releases. Set before every refresh.
       const readCard = document.querySelector('.read .voice--turn.is-story');
-      const research = document.querySelector('#research-and-evidence');
+      // Since 2026-12-17 the Literacy chapter divider sits between them: it takes Research's place here (it slides
+      // over the still card), and chapterDivider() gives Research the same over the divider's own pin.
+      const research = document.querySelector('.chapter--literacy') || document.querySelector('#research-and-evidence');
       const researchOverlap = () => {
         if (!readCard || !research) return;
         const read = readCard.closest('.read'), H = window.innerHeight, h = readCard.offsetHeight;
@@ -976,10 +1034,11 @@ if (typeof gsap === 'undefined' || typeof SplitText === 'undefined' || typeof Sc
       };
       ScrollTrigger.addEventListener('refreshInit', researchOverlap);
       researchOverlap();
+      const literacyDividerCleanup = chapterDivider(document.querySelector('.chapter--literacy'));   // -> Research (page order)
       const chapterCleanup = buildChapterReveals('.ch:not(.ch--closing)');   // Research … Edraak, after READ
       const closingCleanup = buildChapterReveals('.ch--closing');            // Looking ahead, after Global networks
 
-      return () => { document.documentElement.classList.remove('has-turns'); ScrollTrigger.removeEventListener('refreshInit', ceoOverlap); gsap.set('.ceo', { clearProps: 'marginTop' }); ScrollTrigger.removeEventListener('refreshInit', researchOverlap); gsap.set('#research-and-evidence', { clearProps: 'marginTop' }); split.revert(); quoteSplit.revert(); glanceCleanup(); evidenceCleanup(); bridgeCleanup(); iqraliCleanup(); parentCleanup(); readCleanup(); chapterCleanup(); closingCleanup(); };
+      return () => { document.documentElement.classList.remove('has-turns'); ScrollTrigger.removeEventListener('refreshInit', ceoOverlap); gsap.set('.chapter--education', { clearProps: 'marginTop' }); educationCleanup(); literacyDividerCleanup(); ScrollTrigger.removeEventListener('refreshInit', researchOverlap); gsap.set(['.chapter--literacy', '#research-and-evidence'], { clearProps: 'marginTop' }); split.revert(); quoteSplit.revert(); glanceCleanup(); evidenceCleanup(); bridgeCleanup(); iqraliCleanup(); parentCleanup(); readCleanup(); chapterCleanup(); closingCleanup(); };
     }
   );
   window.qrfMotionReady = true;   // read by the safety net in index.html's <head>

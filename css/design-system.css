@@ -140,6 +140,7 @@
   --fs-intro: clamp(20px, 1.25vw, 24px);                /* single-column section intro (Our approach; owner, 2026-12-16) */
   --fs-body:  clamp(17px, 1.15vw, 22px);                /* all running text */
   --fs-small: 14px;                                     /* legal line, lists of names, buttons */
+  --fs-chapter: min(var(--fs-h1), 12.5vw);              /* chapter divider word ("EDUCATION"): the cover title size, narrowed on phones so one long word fits */
   /* old names kept as aliases (used by the base classes below) */
   --fs-display: var(--fs-h1);
   --fs-subhead: var(--fs-h3);

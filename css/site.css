@@ -18,23 +18,26 @@
    through. "From evidence to impact" has no level: it flows straight on from "At a glance" (no overlap), and
    "Our approach" covers it. A new section gets the next number. */
 .queen { z-index: 1; }      /* covers the cover */
-.ceo { z-index: 2; }
-.glance { z-index: 3; }
-.approach { z-index: 4; }
-.bridge { z-index: 5; }
-.iqrali { z-index: 6; }
-.parent { z-index: 7; }
-.read { z-index: 8; }
-#research-and-evidence { z-index: 9; }
-#global-dialogue { z-index: 10; }
-#edraak { z-index: 11; }
-#partners-and-affiliates { z-index: 12; }
-#global-networks { z-index: 13; }
-#looking-ahead { z-index: 14; }
+.chapter--education { z-index: 2; }   /* chapter divider, covers the Queen (2026-12-17) */
+.ceo { z-index: 3; }
+.glance { z-index: 4; }
+.approach { z-index: 5; }
+.bridge { z-index: 6; }
+.iqrali { z-index: 7; }
+.parent { z-index: 8; }
+.read { z-index: 9; }
+.chapter--literacy { z-index: 10; }   /* chapter divider, covers READ's held card (owner's placement, 2026-12-17) */
+#research-and-evidence { z-index: 11; }
+.chapter--evidence { z-index: 12; }   /* chapter divider, covers Research (owner's placement, 2026-12-17) */
+#global-dialogue { z-index: 13; }
+#edraak { z-index: 14; }
+#partners-and-affiliates { z-index: 15; }
+#global-networks { z-index: 16; }
+#looking-ahead { z-index: 17; }
 /* Separation: a soft shadow on the incoming section's top edge, only where it meets a background that is close
    to its own (under 1.3:1 luminance contrast; since stone was dropped on 2026-12-17 that is every boundary but the
    two evidence ones, which get nothing). No borders: the shadow is enough, and the close pairs differ in hue too. */
-:is(.queen, .ceo, .glance, .bridge, .iqrali, .parent, .read, #research-and-evidence, #global-dialogue,
+:is(.queen, .chapter, .ceo, .glance, .bridge, .iqrali, .parent, .read, #research-and-evidence, #global-dialogue,
     #edraak, #partners-and-affiliates, #global-networks, #looking-ahead) { box-shadow: var(--shadow-turn); }
 /* "At a glance" is followed by "From evidence to impact", which sits below it (no level) and has no overlap: clip
    the glance shadow to its top edge, so it never spills down onto the evidence section (owner, 2026-12-17). */
@@ -1325,4 +1328,41 @@ a.lang-menu__item:active { opacity: .6; }
   .lang-menu__item[aria-current] { color: Highlight; }
   .lang-menu__list { border: 1px solid CanvasText; }
   .to-top, .btn { border: 2px solid ButtonText; }
+}
+
+/* ---------- Chapter dividers (owner's concept, 2026-12-17): Education first ----------
+   One full screen: the chapter's photo, its name (v2's "# Education"), and the owner's wave, dots and lines along
+   the bottom. With motion: it slides up over the held section before it, the name rises out of its mask, the wave
+   and dots rise into place, a short hold, then the next section slides up over it (main.js buildChapterDivider).
+   Without JS / reduced motion: the same screen, static. New dividers reuse these classes. */
+.chapter {
+  position: relative; isolation: isolate; overflow: hidden;
+  height: 100svh; min-height: 560px; background: var(--bg-dark);
+}
+.chapter__photo, .chapter__photo img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.chapter__photo img { object-fit: cover; object-position: 50% 50%; }
+/* Shade behind the name, so white text stays readable on the photo (top-left dark, fading out). */
+.chapter__shade {
+  position: absolute; inset: 0;
+  background: linear-gradient(170deg, color-mix(in srgb, var(--brand-ink) 72%, transparent) 0%, color-mix(in srgb, var(--brand-ink) 35%, transparent) 30%, transparent 55%);
+}
+.chapter__inner {
+  position: relative; z-index: 1;
+  max-width: 1680px; margin-inline: auto; padding: var(--space-30) var(--space-20) 0;
+}
+.chapter__title {
+  margin: 0; color: #fff; font-size: var(--fs-chapter); line-height: .92;
+  font-weight: var(--fw-bold); font-style: italic; text-transform: uppercase;
+}
+.chapter__title > span { display: block; }
+.chapter__art { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
+.chapter__dots, .chapter__front { position: absolute; inset: 0; width: 100%; height: 100%; }
+.chapter__dots { object-fit: cover; object-position: 50% 100%; }   /* matches the front SVG's xMidYMax slice */
+.chapter__wave { fill: var(--info-teal); }
+.chapter__wave-front { fill: #fff; }
+@media (max-width: 880px) {
+  .chapter__inner { padding: var(--space-20) var(--space-6) 0; }
+  /* Phones: the art is a band at the bottom at the artwork's own proportions, wider than the screen and anchored
+     right (as the cover art), so the wave and the dots keep a useful size. */
+  .chapter__art { inset: auto 0 0 auto; width: 180%; aspect-ratio: 1920 / 1080; }
 }

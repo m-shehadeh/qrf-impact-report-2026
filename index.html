@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Impact Report 2026 | Queen Rania Foundation</title>
   <meta name="description" content="The Queen Rania Foundation 2026 Impact Report: evidence, early literacy and learning for every child.">
-  <link rel="stylesheet" href="css/design-system.css">
-  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/design-system.css?v=2026-12-17g">
+  <link rel="stylesheet" href="css/site.css?v=2026-12-17g">
   <!-- Mark that JS runs, so [data-reveal] elements can start hidden (no flash before GSAP) -->
   <script>document.documentElement.classList.add('js', 'to-top-js');
     /* Safety net: if main.js never finished setting up (file failed to load, or an error), show everything. */
@@ -16,7 +16,7 @@
   <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollToPlugin.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js"></script>
-  <script defer src="js/main.js"></script>
+  <script defer src="js/main.js?v=2026-12-17g"></script>
 </head>
 <body>
 
@@ -34,7 +34,7 @@
              one is full strength and not a link, the other is dimmed and brightens on hover. -->
         <!-- Language menu (owner's reference, 2026-12-17): a native <details> dropdown, so it opens and closes without JS too. -->
         <details class="lang-menu">
-          <summary class="lang-menu__toggle"><img class="lang-menu__flag" src="images/flag-gb.svg" alt="" width="28" height="28"><span class="visually-hidden">Language: English</span><svg class="lang-menu__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <summary class="lang-menu__toggle"><img class="lang-menu__flag" src="images/flag-gb.svg" alt="" width="28" height="28"><span class="visually-hidden">Language: English</span><svg class="lang-menu__chevron" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></summary>
           <ul class="lang-menu__list" aria-label="Choose a language">
             <!-- TODO: the Arabic page doesn't exist yet: this link opens ar/ (not found until it's built). -->
             <li><a class="lang-menu__item" href="ar/" hreflang="ar"><img class="lang-menu__flag" src="images/flag-jo.svg" alt="" width="28" height="28"><span lang="ar">العربية</span></a></li>
@@ -145,6 +145,32 @@
          Design: images/letter-from-ceo.svg (1920×1080).
          Scrolling (CSS position: sticky only, fully native): the portrait artwork and the heading stay fixed
          while the full letter scrolls up beneath the heading; once the letter ends, the section scrolls away. -->
+    <!-- Chapter divider: Education (owner's images/education.svg, 2026-12-17; v2 "# Education" opens with the CEO letter).
+         Layers, back to front: the photo (images/chapters/education-*.webp, cut from the SVG's embedded photo; a portrait
+         crop on phones), a shade for the title, the title, the halftone dots (rendered from the SVG), then the wave, the
+         white curve and the lines (inline, from the SVG). The 56 MB source SVG is never linked. -->
+    <section class="chapter chapter--education" id="education" aria-labelledby="education-title">
+      <picture class="chapter__photo">
+        <source media="(max-width: 880px)" srcset="images/chapters/education-portrait-800.webp 800w, images/chapters/education-portrait-1200.webp 1200w" sizes="100vw">
+        <img src="images/chapters/education-1920.webp" srcset="images/chapters/education-960.webp 960w, images/chapters/education-1920.webp 1920w, images/chapters/education-3840.webp 3840w" sizes="100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="A teacher reads to young children sitting on a classroom floor; one girl raises her hand.">
+      </picture>
+      <div class="chapter__shade" aria-hidden="true"></div>
+      <div class="chapter__inner">
+        <h2 class="chapter__title" id="education-title"><span>Education</span></h2>
+      </div>
+      <div class="chapter__art" aria-hidden="true">
+        <img class="chapter__dots" src="images/chapters/dots-1920.webp" srcset="images/chapters/dots-1920.webp 1920w, images/chapters/dots-3840.webp 3840w" sizes="100vw" width="1920" height="1080" alt="" loading="lazy" decoding="async">
+        <svg class="chapter__front" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+            <path class="chapter__wave" d="M1928.43,1419.12s-4297.51,0-4297.51,0c124.05-153.96,260.22-302.7,424.2-415.02,172.71-118.32,382.44-190.09,585.32-236.56,453.19-103.79,918.97-33.3,1368.8,54.24,85.95,16.73,171.69,34.47,257.4,52.35q39.58,8.26,78.95,17.45c269.75,62.96,540.4,136.85,820.03,130.6,289.55-6.46,602.07-108.67,766.23-361.56C1931.85,660.62,1932.94,1414.62,1928.43,1419.12Z"/>
+            <path class="deco-line" fill="none" stroke="#e79c90" d="M2017.31,780.78c-193.4,184.65-469.58,279.12-735.56,251.6-287.48-29.74-544.47-190.8-825.75-257.23q-57.4-13.56-115.51-21.93"/>
+            <path class="chapter__wave-front" d="M408.99,994.52c-127.6-66.57-254.52-133.53-396.31-143.22-153.96-10.53-302.76,48.69-450.67,92.73-235.57,70.14-480.33,103.2-723.93,136.02q495.08,1.77,990.08,1.73,190.44-.02,380.89-.03,95.22,0,190.44-.01,47.61,0,95.22,0c15.17,0,78.35,3.17,95.22-.01C528.42,1056.67,468.63,1025.64,408.99,994.52Z"/>
+            <g class="deco-line" fill="none" stroke="#00876d"><path d="M-1787.97,838.82q-1.65-.58-3.31-1.16c-93.97-33.06-183.04-78.17-263.68-137.66"/><path d="M-1772.97,843.93q-4.4-1.47-8.79-2.97"/></g>
+            <g class="deco-line" fill="none" stroke="#e79c90"><path d="M261.78,743.91c-217.63-19.98-440.02,5.77-656.58,42.87-281.5,48.23-561.31,115.42-846.73,125.45-175.84,6.18-356.53-11.46-523.08-65.55"/><path d="M310.43,749.16c-3.34-.42-15.41-1.88-15.41-1.88"/></g>
+            <g class="deco-line" fill="none" stroke="#e79c90"><path d="M1098.37,66.64c66.99-82.75,147.44-155.97,249.67-178.12"/><path d="M1069.68,103.61q7.72-10.34,15.69-20.59"/><path d="M-673.18,321.3c84.67-98.58,223.16-138.02,352.87-130.2,129.71,7.83,253.13,56.95,371.48,110.61,118.35,53.65,235.51,112.9,361.88,143.16,126.38,30.26,265.87,28.81,379.18-34.81,112.88-63.38,184.97-178.26,260.54-283.36"/></g>
+          </svg>
+      </div>
+    </section>
+
     <section class="ceo" id="ceo-letter" aria-labelledby="ceo-title">
       <!-- The track spans the whole section; the backdrop sticks inside it, so it releases with the section's end -->
       <div class="ceo__track">
@@ -721,6 +747,30 @@
       </div>
     </section>
 
+    <!-- Chapter divider: Literacy (owner's images/literacy.svg, 2026-12-17; placed before Research and evidence
+         generation at the owner's request, 2026-12-17). Same layers as Education (see there); the dots image is shared. The 66 MB source SVG is never linked. -->
+    <section class="chapter chapter--literacy" id="literacy" aria-labelledby="literacy-title">
+      <picture class="chapter__photo">
+        <source media="(max-width: 880px)" srcset="images/chapters/literacy-portrait-800.webp 800w, images/chapters/literacy-portrait-1200.webp 1200w" sizes="100vw">
+        <img src="images/chapters/literacy-1920.webp" srcset="images/chapters/literacy-960.webp 960w, images/chapters/literacy-1920.webp 1920w, images/chapters/literacy-3840.webp 3840w" sizes="100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="A girl in a school uniform traces Arabic words in her workbook with her finger.">
+      </picture>
+      <div class="chapter__shade" aria-hidden="true"></div>
+      <div class="chapter__inner">
+        <h2 class="chapter__title" id="literacy-title"><span>Literacy</span></h2>
+      </div>
+      <div class="chapter__art" aria-hidden="true">
+        <img class="chapter__dots" src="images/chapters/dots-1920.webp" srcset="images/chapters/dots-1920.webp 1920w, images/chapters/dots-3840.webp 3840w" sizes="100vw" width="1920" height="1080" alt="" loading="lazy" decoding="async">
+        <svg class="chapter__front" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+            <path class="chapter__wave" d="M1925.08,1378.92s-3155.09,0-3155.09,0c91.07-113.04,191.04-222.23,311.43-304.7,126.8-86.86,280.77-139.55,429.72-173.67,332.72-76.2,674.68-24.45,1004.93,39.82,63.1,12.28,126.05,25.31,188.98,38.44q29.05,6.06,57.96,12.81c198.04,46.22,396.74,100.47,602.03,95.88,212.59-4.75,442.03-79.78,562.55-265.45C1927.59,822.05,1928.39,1375.61,1925.08,1378.92Z"/>
+            <path class="deco-line" fill="none" stroke="#e79c90" d="M2017.31,780.78c-193.4,184.65-469.58,279.12-735.56,251.6-287.48-29.74-544.47-190.8-825.75-257.23q-57.4-13.56-115.51-21.93"/>
+            <path class="chapter__wave-front" d="M1787.01,1022.91c-163.01-45.24-325.15-90.75-506.28-97.34-196.68-7.15-386.77,33.09-575.71,63.02-300.94,47.67-613.61,70.14-924.79,92.45q632.44,1.2,1264.79,1.17,243.28,0,486.56-.02,121.64,0,243.29,0,60.82,0,121.64,0c19.38,0,100.09,2.15,121.64-.01C1939.56,1065.15,1863.19,1044.06,1787.01,1022.91Z"/>
+            <g class="deco-line" fill="none" stroke="#00876d"><path d="M-1787.97,838.82q-1.65-.58-3.31-1.16c-93.97-33.06-183.04-78.17-263.68-137.66"/><path d="M-1772.97,843.93q-4.4-1.47-8.79-2.97"/></g>
+            <g class="deco-line" fill="none" stroke="#e79c90"><path d="M261.78,743.91c-217.63-19.98-440.02,5.77-656.58,42.87-281.5,48.23-561.31,115.42-846.73,125.45-175.84,6.18-356.53-11.46-523.08-65.55"/><path d="M310.43,749.16c-3.34-.42-15.41-1.88-15.41-1.88"/></g>
+            <g class="deco-line" fill="none" stroke="#e79c90"><path d="M1098.37,49.36c66.99-82.75,147.44-155.98,249.67-178.12"/><path d="M1069.68,86.32q7.72-10.34,15.69-20.59"/><path d="M919.5,286.47c48.68-54.71,90.42-117.46,133.27-177.06"/><path d="M-673.18,304.01c84.67-98.58,223.16-138.02,352.87-130.19,129.71,7.82,253.13,56.95,371.48,110.6,96.16,43.6,191.53,90.88,291.7,123.31"/></g>
+          </svg>
+      </div>
+    </section>
+
     <!-- ===================== EVIDENCE CHAPTERS (after READ, before Partners) ===================== -->
     <!-- Built 2026-12-16, no owner design files. Copy: v2 "# Evidence" and "## Edraak", verbatim, headings in v2
          order (sentence case in the HTML, uppercase by CSS). One shared chapter system (.ch, css "Chapters"),
@@ -775,6 +825,30 @@
             <p>The programs received highly positive evaluations, achieving overall scores of 95.71% and 93.9% across the two training types. These results reflect strong assessments of the training content and facilitation, as well as its relevance to Jordan’s public-sector modernization priorities.</p>
           </div>
         </article>
+      </div>
+    </section>
+
+    <!-- Chapter divider: Evidence (owner's images/evidence.svg, 2026-12-17; placed before Contributing to the global dialogue at the owner's request). Same
+         layers as Education (see there); the dots image is shared. The 36 MB source SVG is never linked. -->
+    <section class="chapter chapter--evidence" id="evidence" aria-labelledby="evidence-title">
+      <picture class="chapter__photo">
+        <source media="(max-width: 880px)" srcset="images/chapters/evidence-portrait-800.webp 800w, images/chapters/evidence-portrait-1200.webp 1200w" sizes="100vw">
+        <img src="images/chapters/evidence-1920.webp" srcset="images/chapters/evidence-960.webp 960w, images/chapters/evidence-1920.webp 1920w, images/chapters/evidence-3840.webp 3840w" sizes="100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="Children draw together at round tables in a colourful school reading corner lined with books.">
+      </picture>
+      <div class="chapter__shade" aria-hidden="true"></div>
+      <div class="chapter__inner">
+        <h2 class="chapter__title" id="evidence-title"><span>Evidence</span></h2>
+      </div>
+      <div class="chapter__art" aria-hidden="true">
+        <img class="chapter__dots" src="images/chapters/dots-1920.webp" srcset="images/chapters/dots-1920.webp 1920w, images/chapters/dots-3840.webp 3840w" sizes="100vw" width="1920" height="1080" alt="" loading="lazy" decoding="async">
+        <svg class="chapter__front" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+            <path class="chapter__wave" d="M1925.08,1378.92s-3155.09,0-3155.09,0c91.07-113.04,191.04-222.23,311.43-304.7,126.8-86.86,280.77-139.55,429.72-173.67,332.72-76.2,674.68-24.45,1004.93,39.82,63.1,12.28,126.05,25.31,188.98,38.44q29.05,6.06,57.96,12.81c198.04,46.22,396.74,100.47,602.03,95.88,212.59-4.75,442.03-79.78,562.55-265.45C1927.59,822.05,1928.39,1375.61,1925.08,1378.92Z"/>
+            <path class="deco-line" fill="none" stroke="#e79c90" d="M2017.31,780.78c-193.4,184.65-469.58,279.12-735.56,251.6-287.48-29.74-544.47-190.8-825.75-257.23q-57.4-13.56-115.51-21.93"/>
+            <path class="chapter__wave-front" d="M1787.01,1022.91c-163.01-45.24-325.15-90.75-506.28-97.34-196.68-7.15-386.77,33.09-575.71,63.02-300.94,47.67-613.61,70.14-924.79,92.45q632.44,1.2,1264.79,1.17,243.28,0,486.56-.02,121.64,0,243.29,0,60.82,0,121.64,0c19.38,0,100.09,2.15,121.64-.01C1939.56,1065.15,1863.19,1044.06,1787.01,1022.91Z"/>
+            <g class="deco-line" fill="none" stroke="#00876d"><path d="M-1787.97,838.82q-1.65-.58-3.31-1.16c-93.97-33.06-183.04-78.17-263.68-137.66"/><path d="M-1772.97,843.93q-4.4-1.47-8.79-2.97"/></g>
+            <g class="deco-line" fill="none" stroke="#e79c90"><path d="M261.78,743.91c-217.63-19.98-440.02,5.77-656.58,42.87-281.5,48.23-561.31,115.42-846.73,125.45-175.84,6.18-356.53-11.46-523.08-65.55"/><path d="M310.43,749.16c-3.34-.42-15.41-1.88-15.41-1.88"/></g>
+            <g class="deco-line" fill="none" stroke="#e79c90"><path d="M1098.37-90.13c66.99-82.75,147.44-155.97,249.67-178.12"/><path d="M1069.68-53.16q7.72-10.34,15.69-20.59"/><path d="M919.5,146.99c48.68-54.72,90.42-117.46,133.27-177.06"/><path d="M-673.18,164.53C-588.51,65.95-450.02,26.51-320.31,34.33c129.71,7.83,253.13,56.95,371.48,110.61,96.16,43.59,191.53,90.88,291.7,123.31"/></g>
+          </svg>
       </div>
     </section>
 
