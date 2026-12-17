@@ -62,21 +62,43 @@
 /* Visually hidden, still read by screen readers. */
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
-/* Language switch (owner, 2026-12-17, as augustinusfonden.dk): "EN ع" side by side. The current language is
-   full strength and not clickable; the other sits at 70% and comes to 100% on hover; a press dims it briefly.
-   Each label is a 48px-tall, at least 32px-wide target. */
-.lang-switch { display: flex; align-items: center; gap: 0; }   /* tight pair, as the reference */
-.lang-switch__item {
-  display: grid; place-items: center; width: 48px; height: 48px;   /* square 48×48 target and hover box (owner, 2026-12-17) */
-  color: var(--brand-ink); font-size: var(--fs-body); font-weight: var(--fw-regular); line-height: 1;
-  text-decoration: none; border-radius: var(--radius-sm);
+/* Language menu (owner's reference image, 2026-12-17; replaces the EN / ع pair). A <details> dropdown:
+   the toggle shows the current language and a chevron; the panel (white card, soft shadow) lists العربية and
+   English, the current one in QRF green on a light green tint. Every row and the toggle are 48px tall. */
+.lang-menu { position: relative; }
+.lang-menu__toggle {
+  display: flex; align-items: center; gap: var(--space-1); height: 48px; padding-inline: var(--space-3);
+  color: var(--brand-ink); font-size: var(--fs-body); line-height: 1; text-transform: uppercase;
+  list-style: none; cursor: pointer; user-select: none; border-radius: var(--radius-sm);
+  transition: color .2s ease, background-color .2s ease;
 }
-.lang-switch__item[lang="en"] { text-transform: uppercase; }
-.lang-switch__item[lang="ar"] { padding-block-end: var(--space-1); }   /* Dubai's ع sits low beside Latin capitals */
-.lang-switch__item[aria-current] { cursor: default; color: var(--brand-green); }   /* current language in QRF green (owner, 2026-12-17) */
-a.lang-switch__item { opacity: .7; transition: opacity .2s ease, color .2s ease, background-color .2s ease; }
-a.lang-switch__item:hover { opacity: 1; color: var(--brand-green); background: color-mix(in srgb, var(--brand-green) 8%, #fff); }   /* + the old toggle's light green tint, so the hover is easy to see */
-a.lang-switch__item:active { opacity: .5; transition-duration: .05s; }
+.lang-menu__toggle::-webkit-details-marker { display: none; }
+.lang-menu__toggle:hover, .lang-menu[open] .lang-menu__toggle { color: var(--brand-green); background: color-mix(in srgb, var(--brand-green) 8%, #fff); }
+.lang-menu__chevron {
+  width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+  transition: transform .2s cubic-bezier(.16, 1, .3, 1);
+}
+.lang-menu[open] .lang-menu__chevron { transform: rotate(180deg); }
+.lang-menu__list {
+  position: absolute; inset-block-start: calc(100% + var(--space-2)); inset-inline-end: 0; z-index: 60;
+  display: grid; gap: var(--space-1); min-width: 220px; margin: 0; padding: var(--space-3); list-style: none;
+  background: #fff; border-radius: var(--radius-md); box-shadow: var(--shadow-md);
+}
+.lang-menu[open] .lang-menu__list { animation: lang-menu-in .18s cubic-bezier(.16, 1, .3, 1); }
+@keyframes lang-menu-in { from { opacity: 0; transform: translateY(-6px); } }
+.lang-menu__flag { width: 28px; height: 28px; flex: none; border-radius: 50%; box-shadow: 0 0 0 1px var(--color-divider); }   /* round flag icons; the ring keeps white parts visible on white */
+.lang-menu__item {
+  display: flex; align-items: center; gap: var(--space-3); min-height: 48px; padding-inline: var(--space-4);
+  color: var(--brand-ink); font-size: var(--fs-body); font-weight: var(--fw-bold); line-height: 1.2;
+  text-decoration: none; border-radius: var(--radius-sm); transition: background-color .15s ease, color .15s ease;
+}
+a.lang-menu__item:hover { color: var(--brand-green); background: color-mix(in srgb, var(--brand-ink) 5%, #fff); }
+a.lang-menu__item:active { opacity: .6; }
+.lang-menu__item[aria-current] { cursor: default; color: var(--brand-green); background: color-mix(in srgb, var(--brand-green) 8%, #fff); }
+@media (prefers-reduced-motion: reduce) {
+  .lang-menu[open] .lang-menu__list { animation: none; }
+  .lang-menu__chevron { transition: none; }
+}
 
 /* Download button: icon + label; ≤880px icon only (see Responsive). */
 .btn__icon { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 2;   /* the owner's ic-download.svg (2px, 2026-12-17) */ stroke-linecap: round; stroke-linejoin: round; }
@@ -1300,6 +1322,7 @@ a.lang-switch__item:active { opacity: .5; transition-duration: .05s; }
   .iqrali__bar-track { forced-color-adjust: none; background: Canvas; outline: 1px solid CanvasText; }
   .ch__split-part--b { background: GrayText; }
   .approach__rule, .bridge__rule, .iqrali__rule, .read__rule, .ch__rule { forced-color-adjust: none; background: GrayText; }
-  .lang-switch__item[aria-current] { color: Highlight; }
+  .lang-menu__item[aria-current] { color: Highlight; }
+  .lang-menu__list { border: 1px solid CanvasText; }
   .to-top, .btn { border: 2px solid ButtonText; }
 }

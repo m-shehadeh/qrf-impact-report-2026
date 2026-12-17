@@ -32,11 +32,15 @@
       <nav class="site-header__actions" aria-label="Site tools">
         <!-- Language switch, as augustinusfonden.dk (owner, 2026-12-17): two short labels side by side; the current
              one is full strength and not a link, the other is dimmed and brightens on hover. -->
-        <div class="lang-switch" role="group" aria-label="Language">
-          <span class="lang-switch__item" aria-current="true" lang="en"><span aria-hidden="true">EN</span><span class="visually-hidden">English</span></span>
-          <!-- TODO: the Arabic page doesn't exist yet: this link opens ar/ (not found until it's built). -->
-          <a class="lang-switch__item" href="ar/" hreflang="ar" lang="ar"><span aria-hidden="true">ع</span><span class="visually-hidden">العربية</span></a>
-        </div>
+        <!-- Language menu (owner's reference, 2026-12-17): a native <details> dropdown, so it opens and closes without JS too. -->
+        <details class="lang-menu">
+          <summary class="lang-menu__toggle"><img class="lang-menu__flag" src="images/flag-gb.svg" alt="" width="28" height="28"><span class="visually-hidden">Language: English</span><svg class="lang-menu__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <ul class="lang-menu__list" aria-label="Choose a language">
+            <!-- TODO: the Arabic page doesn't exist yet: this link opens ar/ (not found until it's built). -->
+            <li><a class="lang-menu__item" href="ar/" hreflang="ar"><img class="lang-menu__flag" src="images/flag-jo.svg" alt="" width="28" height="28"><span lang="ar">العربية</span></a></li>
+            <li><span class="lang-menu__item" aria-current="true" lang="en"><img class="lang-menu__flag" src="images/flag-gb.svg" alt="" width="28" height="28">English</span></li>
+          </ul>
+        </details>
         <!-- The full report PDF (owner's content/2026 Impact Report v2.pdf, copied to downloads/; 133 MB). Phones/tablets (≤880px): icon only, the label stays for screen readers. -->
         <a class="btn btn-primary btn--download" href="downloads/QRF-Impact-Report-2026.pdf" download="QRF-Impact-Report-2026.pdf" type="application/pdf">
           <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21.01 15v1.19c0 1.68 0 2.52-.33 3.16a3 3 0 0 1-1.31 1.31c-.64.33-1.48.33-3.16.33H7.81c-1.68 0-2.52 0-3.16-.33a3 3 0 0 1-1.31-1.31C3.01 18.71 3.01 17.87 3.01 16.19V15M7.04 9.73l4.97 4.52 4.97-4.52M12.01 14.25V3.01"/></svg>
@@ -935,7 +939,7 @@
             <ul class="partners__grid" aria-labelledby="affiliates-title">
               <li class="partners__cell"><img class="partners__logo" src="images/logo-jordan-river-foundation.png" alt="Jordan River Foundation" width="380" height="240" loading="lazy" decoding="async"></li>
               <li class="partners__cell"><img class="partners__logo" src="images/logo-queen-rania-teacher-academy.png" alt="Queen Rania Teacher Academy" width="380" height="240" loading="lazy" decoding="async"></li>
-              <li class="partners__cell"><img class="partners__logo" src="images/logo-alaman.png" alt="Al-Aman" width="380" height="240" loading="lazy" decoding="async"></li>
+              <li class="partners__cell"><img class="partners__logo" src="images/logo-alaman-en.png" alt="Al-Aman" width="380" height="240" loading="lazy" decoding="async"></li>
               <li class="partners__cell"><img class="partners__logo" src="images/logo-edraak.png" alt="Edraak" width="380" height="240" loading="lazy" decoding="async"></li>
               <li class="partners__cell"><img class="partners__logo" src="images/logo-queen-rania-award.png" alt="Queen Rania Award" width="380" height="240" loading="lazy" decoding="async"></li>
               <li class="partners__cell"><img class="partners__logo" src="images/logo-madrasti.png" alt="Madrasati" width="380" height="240" loading="lazy" decoding="async"></li>

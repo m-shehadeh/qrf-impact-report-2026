@@ -11,6 +11,14 @@
   }
 }
 
+// ---------- Language menu (<details>): close on a click outside it, and on Escape (focus back on the toggle) ----------
+document.querySelectorAll('.lang-menu').forEach((menu) => {
+  document.addEventListener('click', (e) => { if (menu.open && !menu.contains(e.target)) menu.open = false; });
+  menu.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); }
+  });
+});
+
 // ---------- Animation (GSAP) ----------
 // If GSAP didn't load (offline, blocked CDN), show everything as-is.
 if (typeof gsap === 'undefined' || typeof SplitText === 'undefined' || typeof ScrollTrigger === 'undefined' || typeof ScrollToPlugin === 'undefined') {
