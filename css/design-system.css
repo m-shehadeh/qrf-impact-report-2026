@@ -1,0 +1,306 @@
+/* ============================================================
+   QRF — Queen Rania Foundation | Design System
+   نظام التصميم — مبني على الـ Brand Manual الرسمي (2025)
+   المصدر الوحيد للألوان والخطوط والمسافات لكل الموقع.
+   أي تعديل هون بينعكس على الموقع كله.
+   ============================================================ */
+
+/* ============================================================
+   1) FONTS — الخطوط
+   Poppins (إنجليزي) من Google Fonts.
+   Dubai (عربي) لازم تنزّله من dubaifont.com وتضيف ملفاته.
+   مؤقتاً حطّينا Tajawal كبديل عربي لحد ما تضيف Dubai.
+   ============================================================ */
+/* Poppins — ملفات محلية (مجلد fonts/poppins) — كل الأوزان 100–900 عادي ومائل */
+@font-face { font-family: 'Poppins'; src: url('../fonts/poppins/Poppins-Thin.ttf') format('truetype'); font-weight: 100; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('../fonts/poppins/Poppins-ThinItalic.ttf') format('truetype'); font-weight: 100; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('../fonts/poppins/Poppins-ExtraLight.ttf') format('truetype'); font-weight: 200; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('../fonts/poppins/Poppins-ExtraLightItalic.ttf') format('truetype'); font-weight: 200; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('../fonts/poppins/Poppins-Light.ttf') format('truetype'); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('../fonts/poppins/Poppins-LightItalic.ttf') format('truetype'); font-weight: 300; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('../fonts/poppins/Poppins-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('../fonts/poppins/Poppins-Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('../fonts/poppins/Poppins-Medium.ttf') format('truetype'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('../fonts/poppins/Poppins-MediumItalic.ttf') format('truetype'); font-weight: 500; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('../fonts/poppins/Poppins-SemiBold.ttf') format('truetype'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('../fonts/poppins/Poppins-SemiBoldItalic.ttf') format('truetype'); font-weight: 600; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('../fonts/poppins/Poppins-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('../fonts/poppins/Poppins-BoldItalic.ttf') format('truetype'); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('../fonts/poppins/Poppins-ExtraBold.ttf') format('truetype'); font-weight: 800; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('../fonts/poppins/Poppins-ExtraBoldItalic.ttf') format('truetype'); font-weight: 800; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('../fonts/poppins/Poppins-Black.ttf') format('truetype'); font-weight: 900; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('../fonts/poppins/Poppins-BlackItalic.ttf') format('truetype'); font-weight: 900; font-style: italic; font-display: swap; }
+
+/* خط Dubai — من ملفاتك المحلية (مجلد fonts/dubai-cufonfonts)
+   ملاحظة: ../ معناها "اطلع برّا مجلد css" لحتى توصل لمجلد fonts */
+@font-face {
+  font-family: 'Dubai';
+  src: url('../fonts/dubai-cufonfonts/Dubai-Light.ttf') format('truetype');
+  font-weight: 300; font-display: swap;
+}
+@font-face {
+  font-family: 'Dubai';
+  src: url('../fonts/dubai-cufonfonts/Dubai-Regular.ttf') format('truetype');
+  font-weight: 400; font-display: swap;
+}
+@font-face {
+  font-family: 'Dubai';
+  src: url('../fonts/dubai-cufonfonts/Dubai-Medium.ttf') format('truetype');
+  font-weight: 500; font-display: swap;
+}
+@font-face {
+  font-family: 'Dubai';
+  src: url('../fonts/dubai-cufonfonts/Dubai-Bold.ttf') format('truetype');
+  font-weight: 700; font-display: swap;
+}
+
+:root {
+  /* ==========================================================
+     2) BRAND PALETTE — لوحة ألوان البراند الرسمية
+     (نفس أسماء وأكواد المانيوال بالظبط)
+     ========================================================== */
+  /* -- Primary / أساسية -- */
+  --brand-magenta: #FF1490;
+  --brand-pink:    #EAA8BD;
+  --brand-green:   #05806E;
+  --brand-mint:    #17E0BD;
+  --brand-gray:    #E1DFE4;
+  --brand-charcoal:#3C3C3B;
+  --brand-graphite:#343741;  /* every section title's second line (owner, 2026-12-16) */
+  --brand-ink:     #231F20;  /* the cover title's "REPORT" and "2026" (owner, 2026-12-16): 16.1:1 on the cream */
+
+  /* -- Secondary (INFOGRAPHICS ONLY / للشارتات فقط) -- */
+  --info-coral:  #EE415F;
+  --info-orange: #ED9272;
+  --info-peach:  #FFCFB2;
+  --info-blue:   #B2EAF9;
+  --info-gray:   #8F8B88;
+  --info-taupe:  #D6C7BE;
+  --info-pink:   #E44398;  /* pink from the artwork lines; the "Read" colour in the owner's Figma. 3.8:1 on white: large text only */
+  --info-salmon:    #E99A8D;  /* "Our values" scene (owner's brief, swapped 2026-12-16). Charcoal text on it: 5.0:1 */
+  --info-peach:  #E79C90;   /* Parent Education model bars (owner, 2026-12-16) */
+  --info-slate:     #A4B2B5;  /* "Our mission" scene (owner's brief). Charcoal text on it: 5.1:1 */
+  --info-teal:   #46C0B9;  /* teal from the owner's artwork (CEO waves, "2026 at a glance"), also the "Our vision"
+                              scene, partners bars and approach wave: the one turquoise (owner unified #4ABDB5 into it,
+                              2026-12-16). Charcoal text on it: 5.0:1. On white 2.2:1: shapes and bars only, never text */
+
+  /* ==========================================================
+     3) SEMANTIC TOKENS — توكنز حسب الاستخدام
+     هاي يلي رح نستخدمها بالكود (مش ألوان البراند مباشرة).
+     هيك لو تغيّر لون، بنغيّره بمكان واحد.
+     ========================================================== */
+  --color-text:        var(--brand-charcoal); /* كل النصوص */
+  --color-heading-1:   var(--brand-mint);     /* سطر العنوان الأول (منت) */
+  --color-heading-2:   var(--brand-graphite); /* سطر العنوان الثاني: every section title's second line (owner, 2026-12-16) */
+  /* Section titles and subtitles (owner, 2026-12-17): turquoise, the owner's #49c0b8, served by the one turquoise
+     token (#46C0B9, looks the same). Title line 1 and the green-family subtitles (chapter row headings, Edraak's
+     small headings, partner group titles, voice card labels). Contrast, flagged: 2.2:1 on white, 1.76 on haze,
+     below 3:1 even for large text. */
+  --color-title-1:     var(--info-teal);
+  /* Every statistic and counter on the page (owner, 2026-12-17): numbers #ef465c, served by the coral token
+     (#EE415F, same look: one coral), labels ("brief") #231F20. Coral is 3.8:1 on white, 3.5 on blush/rose:
+     fine for these large bold numbers (3:1). */
+  --color-stat:        var(--info-coral);
+  --color-stat-label:  var(--brand-ink);
+  --color-subhead:     var(--brand-magenta);  /* العناوين الفرعية (ماجنتا) */
+  --color-accent:      var(--brand-magenta);  /* أرقام ولمسات مهمة */
+
+  --bg-base:    #FFFFFF;        /* الخلفية الأساسية */
+  --bg-light:   var(--brand-gray);     /* خلفية أقسام فاتحة */
+  --bg-cream:   #FFFEF4;               /* Cover (hero) background, from the cover artwork file */
+  --bg-haze:    #E8E4EC;               /* CEO letter background, from the owner's file letter-from-ceo.svg */
+  --bg-stone:   #D7D2CB;               /* Queen's message background, from the owner's file queen messege.svg */
+  --bg-blush:   #FEF4F5;               /* Iqrali chapter background: --info-coral at 6% on white (owner, 2026-12-16); coral text on it 3.5:1 */
+  --bg-rose:    #FDF4F9;               /* READ chapter background: --info-pink at 6% on white (owner, 2026-12-16); pink text on it 3.5:1 */
+  --bg-dark:    var(--brand-charcoal); /* خلفية أقسام غامقة */
+  /* Keyboard focus ring. Magenta is 3:1 or more on white, cream, blush, rose and charcoal; sections with a
+     background it fails on (the evidence colours: 1.65:1) set it to charcoal instead (polish, 2026-12-17). */
+  --focus-ring: var(--brand-magenta);
+  --bg-mint:    var(--brand-mint);     /* صناديق الإحصائيات */
+
+  --color-border: var(--brand-gray);
+  --color-divider: color-mix(in srgb, var(--brand-charcoal) 15%, transparent);   /* every 1px divider line on the page (owner, 2026-12-16) */
+
+  /* ==========================================================
+     4) TYPOGRAPHY — الخطوط والأحجام
+     ========================================================== */
+  --font-en: 'Poppins', system-ui, sans-serif;  /* إنجليزي */
+  --font-ar: 'Dubai', sans-serif;                /* عربي */
+
+  /* TYPE SCALE, one set for the whole page (owner, 2026-12-16: "unify all text styles"). Sizes grow with the
+     screen between a minimum and the 1920px value; phones (<= 880px) get their own values in the @media rule
+     right after :root. Never set a font-size in site.css with a raw value: use these. */
+  --fs-h1:    clamp(72px, 10vw, 192px);                 /* H1   cover title "IMPACT / REPORT / 2026" */
+  --fs-h2:    clamp(44px, min(5.6vw, 12svh), 108px);    /* H2   every section title (12svh: only binds on short, wide screens) */
+  --fs-h3:    clamp(26px, 2.35vw, 45px);                /* H3   row headings, programme names, scene sub-titles */
+  --fs-h4:    clamp(20px, 1.5vw, 28px);                 /* H4   small headings, names, pull quotes */
+  --fs-quote: clamp(28px, 3vw, 58px);                   /* large quote / statement */
+  --fs-message: 28px;                                   /* the Queen's message, fixed 28px on desktop (owner, 2026-12-16) */
+  --fs-lead:  clamp(22px, 1.8vw, 34px);                 /* opening paragraph, intros */
+  --fs-intro: clamp(20px, 1.25vw, 24px);                /* single-column section intro (Our approach; owner, 2026-12-16) */
+  --fs-body:  clamp(17px, 1.15vw, 22px);                /* all running text */
+  --fs-small: 14px;                                     /* legal line, lists of names, buttons */
+  /* old names kept as aliases (used by the base classes below) */
+  --fs-display: var(--fs-h1);
+  --fs-subhead: var(--fs-h3);
+  --fs-card:    var(--fs-h4);
+  --fs-body-lg: var(--fs-lead);
+  /* Statistics, one style for the whole page (owner, 2026-12-16): number + label. Sized for the pinned
+     "At a glance" stage (min with svh), and used the same everywhere else. */
+  --fs-stat:       clamp(28px, min(2.7vw, 4.8svh), 52px);
+  --fs-stat-label: clamp(13px, min(1vw, 1.85svh), 20px);   /* H5: statistic labels, quote names, small labels */
+
+  --fw-light:    300;
+  --fw-regular:  400;
+  --fw-semibold: 600;
+  --fw-bold:     700;
+  --fw-black:    900;
+
+  /* ==========================================================
+     5) SPACING — المسافات (أساس 4px)
+     ========================================================== */
+  --space-1: 4px;   --space-2: 8px;   --space-3: 12px;
+  --space-4: 16px;  --space-6: 24px;  --space-8: 32px;
+  --space-12: 48px; --space-16: 64px; --space-20: 80px;
+  --space-30: 120px; /* بين الأقسام الكبيرة */
+
+  /* Decorative lines (cover, Queen's message, every future section): one thickness everywhere */
+  --line-width: 1.5px;
+  --line-opacity: .25;  /* every decorative line, all sections (owner, 2026-12-16: 50%, then 25%) */
+
+  /* 6) RADIUS & SHADOWS — الزوايا والظلال */
+  --radius-sm: 8px; --radius-md: 16px; --radius-lg: 24px; --radius-xl: 48px;   /* Frontline voices card (owner's sketch, 2026-12-16) */ --radius-pill: 999px;
+  --shadow-sm: 0 1px 3px rgba(60,60,59,.08);
+  --shadow-md: 0 6px 20px rgba(60,60,59,.10);
+  /* Page turns (owner, 2026-12-17): a very soft shadow cast upward from an incoming section's top edge, so it
+     reads as a layer sliding over the one before. Negative spread keeps it off the sides. */
+  --shadow-turn: 0 calc(-1 * var(--space-2)) var(--space-12) calc(-1 * var(--space-2)) rgba(60,60,59,.08);   /* softer (owner, 2026-12-17) */
+  /* Page turns: reading room added below the last content of a section that the next one covers, so the last
+     lines can be read before the takeover (owner, 2026-12-17). Motion on only (html.has-turns, main.js). */
+  --turn-room: 40svh;
+
+  /* 7) LAYOUT */
+  --container: 1200px;
+}
+
+/* ============================================================
+   8) BASE — ضبط أساسي
+   ============================================================ */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+/* No CSS smooth scrolling: it breaks GSAP ScrollTrigger. Smooth anchor scrolling is done in js/main.js */
+body {
+  font-family: var(--font-en);
+  font-size: var(--fs-body);
+  line-height: 1.6;
+  color: var(--color-text);
+  background: var(--bg-base);
+  -webkit-font-smoothing: antialiased;
+}
+/* Phone values of the type scale (<= 880px, the page breakpoint) */
+@media (max-width: 880px) {
+  :root {
+    --fs-h2:    clamp(31px, 9vw, 56px);     /* keeps 14-letter "IMPLEMENTATION" whole down to 360px */
+    --fs-h3:    clamp(24px, 6.2vw, 34px);
+    --fs-h4:    clamp(18px, 5vw, 22px);
+    --fs-quote: clamp(24px, 6.4vw, 32px);
+    --fs-message: clamp(20px, 5.6vw, 24px);
+    --fs-lead:  clamp(20px, 5.4vw, 26px);
+    --fs-intro: clamp(18px, 5vw, 20px);
+    --fs-body:  16px;
+  }
+}
+/* للنصوص العربية: حط lang="ar" dir="rtl" وبتشتغل تلقائياً */
+[lang="ar"] { font-family: var(--font-ar); }
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+
+/* ============================================================
+   9) TYPE STYLES — أنماط النصوص الجاهزة
+   مثال: <h1 class="display">IMPACT REPORT</h1>
+   ============================================================ */
+.display {
+  font-size: var(--fs-display);
+  font-weight: var(--fw-black);
+  font-style: italic;
+  line-height: .96;
+  letter-spacing: -1px;
+}
+.h1 { font-size: var(--fs-h1); font-weight: var(--fw-black); font-style: italic; line-height: 1.05; }
+.h2 { font-size: var(--fs-h2); font-weight: var(--fw-black); font-style: italic; line-height: 1.1; }
+.subhead {
+  font-size: var(--fs-subhead);
+  font-weight: var(--fw-black);
+  font-style: italic;
+  color: var(--color-subhead);   /* ماجنتا */
+  line-height: 1.1;
+}
+.body-lg { font-size: var(--fs-body-lg); line-height: 1.55; }
+.eyebrow { /* نص صغير فوق العنوان، كابس */
+  font-size: var(--fs-small);
+  font-weight: var(--fw-bold);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+.details { font-family: var(--font-en); font-size: var(--fs-small); letter-spacing: 1px; }
+
+/* عنوان ثنائي اللون: سطر منت فوق + سطر فحمي تحت */
+.heading-twotone .line-1 { color: var(--color-heading-1); display: block; }
+.heading-twotone .line-2 { color: var(--color-heading-2); display: block; }
+
+/* ============================================================
+   10) COMPONENTS — مكوّنات جاهزة
+   ============================================================ */
+/* الحاوية — توسّط المحتوى */
+.container {
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--space-6);
+}
+
+/* قسم بمسافات عمودية */
+.section { padding-block: var(--space-30); }
+.section--light { background: var(--bg-light); }
+.section--dark  { background: var(--bg-dark); color: #fff; }
+
+/* الزر — مثل زر DOWNLOAD */
+.btn {
+  display: inline-flex; align-items: center; gap: var(--space-2);
+  font-family: var(--font-en);
+  padding: var(--space-3) var(--space-6);
+  border-radius: var(--radius-sm);
+  font-weight: var(--fw-bold); font-size: var(--fs-small);
+  text-transform: uppercase; letter-spacing: 1px;
+  border: none; cursor: pointer; transition: opacity .2s ease, scale .1s ease-out;
+}
+.btn:hover { opacity: .9; }
+.btn:active { scale: .97; }                       /* press feedback (animate, 2026-12-17) */
+@media (prefers-reduced-motion: reduce) { .btn:active { scale: none; } }
+.btn-primary { background: var(--brand-green); color: #fff; }
+.btn-magenta { background: var(--brand-magenta); color: #fff; }
+
+/* صندوق الإحصائية — خلفية منت + أرقام ماجنتا (من التقرير) */
+.stat-box {
+  background: var(--bg-mint);
+  color: #fff;
+  border-radius: var(--radius-md);
+  padding: var(--space-6);
+  font-family: var(--font-en);
+  text-transform: uppercase;
+  line-height: 1.7;
+  letter-spacing: .5px;
+}
+.stat-box .num { color: var(--brand-magenta); font-weight: var(--fw-bold); }
+
+/* رقم الصفحة/القسم الكبير الجانبي */
+.page-marker { font-weight: var(--fw-black); font-style: italic; color: var(--brand-gray); font-size: 40px; }
+
+/* ============================================================
+   11) UTILITIES — مساعدات لونية سريعة
+   ============================================================ */
+.text-magenta  { color: var(--brand-magenta); }
+.text-mint     { color: var(--brand-mint); }
+.text-green    { color: var(--brand-green); }
+.text-charcoal { color: var(--brand-charcoal); }
+.bg-mint   { background: var(--brand-mint); }
+.bg-light  { background: var(--bg-light); }
+.bg-dark   { background: var(--bg-dark); color:#fff; }

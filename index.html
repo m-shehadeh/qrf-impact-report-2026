@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Impact Report 2026 | Queen Rania Foundation</title>
+  <meta name="description" content="The Queen Rania Foundation 2026 Impact Report: evidence, early literacy and learning for every child.">
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/site.css">
+  <!-- Mark that JS runs, so [data-reveal] elements can start hidden (no flash before GSAP) -->
+  <script>document.documentElement.classList.add('js', 'to-top-js');
+    /* Safety net: if main.js never finished setting up (file failed to load, or an error), show everything. */
+    addEventListener('load', function () { if (!window.qrfMotionReady) document.documentElement.classList.remove('js'); });</script>
+  <!-- GSAP (pinned version) -->
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollToPlugin.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="#top" aria-label="Queen Rania Foundation, home">
+        <img src="images/logo-qrf.svg" alt="Queen Rania Foundation" width="231" height="48">
+      </a>
+
+      <nav class="site-header__actions" aria-label="Site tools">
+        <!-- Language switch, as augustinusfonden.dk (owner, 2026-12-17): two short labels side by side; the current
+             one is full strength and not a link, the other is dimmed and brightens on hover. -->
+        <div class="lang-switch" role="group" aria-label="Language">
+          <span class="lang-switch__item" aria-current="true" lang="en"><span aria-hidden="true">EN</span><span class="visually-hidden">English</span></span>
+          <!-- TODO: the Arabic page doesn't exist yet: this link opens ar/ (not found until it's built). -->
+          <a class="lang-switch__item" href="ar/" hreflang="ar" lang="ar"><span aria-hidden="true">ع</span><span class="visually-hidden">العربية</span></a>
+        </div>
+        <!-- The full report PDF (owner's content/2026 Impact Report v2.pdf, copied to downloads/; 133 MB). Phones/tablets (≤880px): icon only, the label stays for screen readers. -->
+        <a class="btn btn-primary btn--download" href="downloads/QRF-Impact-Report-2026.pdf" download="QRF-Impact-Report-2026.pdf" type="application/pdf">
+          <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21.01 15v1.19c0 1.68 0 2.52-.33 3.16a3 3 0 0 1-1.31 1.31c-.64.33-1.48.33-3.16.33H7.81c-1.68 0-2.52 0-3.16-.33a3 3 0 0 1-1.31-1.31C3.01 18.71 3.01 17.87 3.01 16.19V15M7.04 9.73l4.97 4.52 4.97-4.52M12.01 14.25V3.01"/></svg>
+          <span class="btn__label">Download PDF</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <!-- Cover artwork, from images/hero-slider/cover-untitled-1.svg (1920×1080 artboard), in two layers:
+           1) the three curved lines + red hill as vectors (they animate), 2) everything in front of them as an image -->
+      <div class="hero__art" data-reveal>
+        <svg class="hero__lines" viewBox="0 0 1920 1080" fill="none" stroke-miterlimit="10" aria-hidden="true" focusable="false">
+          <path class="deco-line hero__line hero__line--green" d="M1920,172c-15.1,68.9-79,116.9-144.8,142.3-65.8,25.4-137.1,34.6-202.4,61.3-42.5,17.4-82.8,42.2-128.1,49.2-30.7,4.8-62.2,1-93.2,3.8-77.9,7.1-98.1,69-137.8,125-32.1,45.1-71,87.3-120.8,113-22.6,11.6-48.7,19.4-73.4,13.3-21.5-5.3-39-20.4-56.7-33.7-124.2-93.6-270.1-100.6-418.1-72.6-106.3,20.1-216.8,44.4-321.1,15.5-46-12.8-88.6-35.4-131.1-57.3-30.7-15.8-61.6-31.4-92.6-46.6" stroke="#00806e"/>
+          <path d="M1920,1080v-165.5s-463.7-296.5-514.5-331.9c-49.3-34.4-111.8-53.7-172-35.9-59.4,17.5-95.7,66-132.9,106.1-70.9,76.3-217.6,267.7-556.3,427.2h1375.7Z" fill="#ef465c"/>
+          <g class="deco-line hero__line hero__line--pink" stroke="#e44398">
+            <path d="M456.1,586.2c21.6,7,45,17.1,70.7,30.7,153.8,81.2,155.6,57.3,318.5,15.9,162.9-41.4,434.9,79.5,551.2,91.4,51,5.2,102.5,6.2,153.7,4.3,29.8-1.1,59.7-1.7,89.5,0,27.9,1.6,55.1,6.7,82.7,10.1,45.9,5.7,92.9,10.8,139.2,8.3,17.1-.9,47.2-1.4,58.3-17.5"/>
+            <path d="M422.4,577.5c2.3.4,4.7.9,7.1,1.4,3.8.8,7.7,1.8,11.6,2.8"/>
+            <path d="M279.5,610.3c36.6-26.1,74.9-40,122.6-35.7"/>
+            <path d="M235.6,647.3c4.6-4.4,9.3-8.7,13.9-12.8,5.1-4.5,10.2-8.9,15.3-13"/>
+            <path d="M0,719.1s112.8,32.4,198.4-36.5c5.7-4.6,11.3-9.6,16.7-15.2"/>
+          </g>
+          <g class="deco-line hero__line hero__line--red" stroke="#e54460">
+            <path d="M992.9,413.3C695.3,506.3,203.7,617.7,0,494.1"/>
+            <path d="M1021.1,403.8c-2.6.8-8.8,3.3-11.4,4.2"/>
+            <path d="M1920,764.8s-84.6-232.5-219.5-243.4c-134.8-10.9-351.1-254.3-485.9-188.9-28.7,13.9-87.6,36.8-165.4,62.6-3.9,1.3-7.7,2.6-11.7,3.9"/>
+          </g>
+        </svg>
+        <picture>
+          <source type="image/avif" srcset="images/hero/cover-front-1920.avif 1920w, images/hero/cover-front-3840.avif 3840w" sizes="100vw">
+          <source type="image/webp" srcset="images/hero/cover-front-1920.webp 1920w, images/hero/cover-front-3840.webp 3840w" sizes="100vw">
+          <img src="images/hero/cover-front-1920.webp" width="1920" height="1080" fetchpriority="high"
+               alt="A smiling boy looks up, set against hills of coloured sand and halftone dots">
+        </picture>
+      </div>
+
+      <div class="container hero__inner">
+        <h1 class="display heading-twotone hero__title" id="hero-title" aria-label="Impact Report 2026" data-reveal>
+          <span class="line-1">Impact</span>
+          <span class="line-2">Report</span>
+          <span class="hero__year">2026</span>
+        </h1>
+      </div>
+
+      <a class="scroll-cue" href="#queen-message" data-reveal>
+        <svg class="scroll-cue__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <defs><clipPath id="cue-clip"><circle cx="24" cy="24" r="21"/></clipPath></defs>
+          <circle cx="24" cy="24" r="22"/>
+          <g clip-path="url(#cue-clip)"><path class="scroll-cue__arrow" d="M24 13v21M15 26l9 9 9-9"/></g>
+        </svg>
+        <span class="scroll-cue__label">Scroll to explore</span>
+      </a>
+    </section>
+
+    <!-- ============ QUEEN RANIA'S MESSAGE ============ -->
+    <!-- Source: content/2026_QRF_Impact_Report.md, PDF page 3 -->
+    <section class="queen" id="queen-message" aria-label="A message from Queen Rania">
+      <!-- Decoration from images/queen messege.svg (1920×1080 artboard): peach wave + thin lines.
+           Colours are the artwork's own values (like the cover lines). -->
+      <svg class="queen__deco" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" fill="none" stroke-miterlimit="10" aria-hidden="true" focusable="false">
+        <path class="queen__peach" d="M833.6,1080s101.3-232.7,393.8-277.2c61.3-8.9,229.8-31.1,343.1-182.7,83.1-127.6,219.6-385.3,349.6-404.4v864.3H833.6" fill="#f7d5b8"/>
+        <g class="deco-line queen__line queen__line--red" stroke="#e54460">
+          <path d="M939.5,868.6c13.9-9,28.2-17,42.9-23.6,38.3-18.7,102.7-56.7,237-51,29.3,1.3,174.7,21.7,280-132.3,91.7-134.3,158.6-289.4,420.6-340.7"/>
+          <path d="M828.5,968.4c19.2-22,41.2-44.7,65.3-65.3"/>
+          <path d="M811.7,988.4c3.3-4,6.7-8.1,10.2-12.2"/>
+          <path d="M746.4,1080s21.5-36.7,57.7-82.2"/>
+        </g>
+        <g class="deco-line queen__line queen__line--green" stroke="#00806e">
+          <path d="M912.6,80.6c14.9-23.8,27.5-49.8,38.6-80.6"/>
+          <path d="M898.3,101.8c3-4.2,6-8.4,8.8-12.6"/>
+          <path d="M0,6.1s137.9,56.9,229.7,114.9c37.2,24.2,259.8,113,362.1,60.1s143.6-8.4,143.6-8.4c0,0,42.2,55,98.2,1.3,20.1-19.3,37.6-37.7,52.9-56.7"/>
+        </g>
+      </svg>
+
+      <div class="container queen__inner">
+        <!-- Portrait: always shown whole (never cropped) and never animated (owner's decision).
+             Rebuilt from QRF's uncompressed originals (780×1100 1x + 1560×2200 2x WebP for Retina/HiDPI screens). -->
+        <div class="queen__photo">
+          <picture>
+            <!-- 2026-12-16: the photo moved to images/queen-rania.webp (1560x2200, sharp on Retina); relinked -->
+            <img src="images/queen-rania.webp" width="780" height="1100" decoding="async"
+                 alt="Queen Rania Al Abdullah, smiling, arms crossed, in a light blue blouse">
+          </picture>
+        </div>
+
+        <!-- White card with the message; a halftone square sits behind its bottom-left corner -->
+        <figure class="queen__card" data-reveal>
+          <blockquote class="queen__quote">
+            <p>“We must do better for all our children. Every girl and every boy at every age. It is their right and our responsibility.”</p>
+          </blockquote>
+          <figcaption class="queen__name" data-reveal>Rania Al Abdullah</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ LETTER FROM THE CEO ============ -->
+    <!-- Source: content/2026_QRF_Impact_Report.md, PDF pages 6–7 (two-column text, reassembled in reading order).
+         Design: images/letter-from-ceo.svg (1920×1080).
+         Scrolling (CSS position: sticky only, fully native): the portrait artwork and the heading stay fixed
+         while the full letter scrolls up beneath the heading; once the letter ends, the section scrolls away. -->
+    <section class="ceo" id="ceo-letter" aria-labelledby="ceo-title">
+      <!-- The track spans the whole section; the backdrop sticks inside it, so it releases with the section's end -->
+      <div class="ceo__track">
+        <div class="ceo__backdrop">
+
+          <!-- Artwork, right side, in three layers (viewBox = the design's x 612–1920 strip) -->
+          <div class="ceo__art">
+            <svg class="ceo__art-back" viewBox="612 0 1308 1080" aria-hidden="true" focusable="false">
+              <image href="images/ceo/halftone-coral-2x.webp" x="1090.5" y="257" width="829.5" height="823"/>
+              <path d="M689.1,1080s206-178,286-245.7,282-271.7,529-203.7c190,60,345.8,90,415.9,18v431.3H689.1" fill="#46c0b9"/>
+            </svg>
+            <picture class="ceo__photo">
+              <source type="image/webp" srcset="images/ceo/bassem-saad-864.webp 864w, images/ceo/bassem-saad-1728.webp 1728w"
+                      sizes="(max-width: 880px) 70vw, 45vw">
+              <img src="images/ceo/bassem-saad-864.webp" width="864" height="940" decoding="async"
+                   alt="Bassem Saad, CEO of the Queen Rania Foundation, smiling, in a navy suit and red tie">
+            </picture>
+            <svg class="ceo__art-front" viewBox="612 0 1308 1080" fill="none" aria-hidden="true" focusable="false">
+              <path d="M798.4,1080s162-202.4,353.3-206.4c64.7-2,135.3,4.7,292,56.7,54,14.7,254.2,76.4,395.8,15.6,32.9-14.7,72.4-38.9,80.5-47.6v181.8H798.4" fill="#fff"/>
+              <path class="deco-line" d="M612.4,1080s110.2-160.6,259.1-206.7c46.7-13.3,118.3-42.5,416.7,47.1,274.4,81.4,494.1,72.6,634.9-126.3" stroke="#e54460"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="container ceo__inner">
+        <!-- Heading stays fixed (sticky) while the letter scrolls up beneath it -->
+        <h2 class="ceo__title" id="ceo-title">
+          <span class="ceo__title-1">Letter from</span>
+          <span class="ceo__title-2">the CEO</span>
+        </h2>
+
+        <div class="ceo__letter">
+          <p>Dear friends and partners,</p>
+          <p>At the Queen Rania Foundation, evidence has always been central to how we work. Yet evidence fulfils its purpose only when it leads to better learning opportunities for children. For us, this means looking beyond what works and considering how effective approaches can be delivered, sustained and expanded through families, classrooms, and existing systems and services.</p>
+          <p>This understanding shaped our work throughout 2026. We continued to support children’s Arabic literacy from the earliest years, while strengthening the conditions that allow effective practices to become part of everyday life. We listened more closely to parents, teachers, midwives, service providers and youth. We tested assumptions, adapted our approaches and worked through existing systems so that support could reach people where they already are.</p>
+          <p>Through Iqrali, families received books, guidance and practical support to make shared reading part of daily life. By integrating the program into vaccination centres, which more than 95% of parents visit with their children, we were able to reach families through services they already use and trust.</p>
+          <p>This year, Iqrali was selected for the HundrED Global Collection 2027, recognising it as one of the world’s most impactful and scalable innovations in education. Following its recognition through the WISE Prize for Education, this milestone further affirmed the program’s promise and potential to serve more families in Jordan and the Arab world.</p>
+          <p>In schools, READ continued to make books more accessible and reading more inviting. Libraries, classroom reading corners and mobile libraries that bring books and reading activities directly to schools created opportunities for children to choose stories, borrow books and experience reading for pleasure. The most meaningful signs of progress were found not only in the spaces established and books distributed, but also in the changes described by students and educators: children asking to visit the library, taking stories home and sharing what they had learned with their families.</p>
+          <p>Our commitment to growing the evidence base that allows for informed decision making in education continued throughout the past year. Research across schools, parental practices, and communities examined learning, reading motivation, youth agency and the pressures facing education systems. We continued translating this evidence into practical resources and programs, while building the capacity of institutions to apply evidence and behavioral science in their own work.</p>
+          <p>In September, QRF convened a discussion alongside the United Nations General Assembly on one of the most persistent challenges in social impact: the gap between intention and action. The conversation reflected a lesson that runs through our work. Good intentions are not enough. We must understand what makes an action difficult, design around people’s real lives and continue learning as programs grow.</p>
+          <p>None of this work happens alone. It depends on partners, funders, educators, researchers, communities and families who share our belief that every child deserves the opportunity to read, learn and thrive.</p>
+          <p>Thank you for continuing this journey with us.</p>
+          <p class="ceo__sign">With gratitude,<br><span class="ceo__sign-name">Bassem Saad</span><br>CEO, Queen Rania Foundation</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 2026 AT A GLANCE ===================== -->
+    <!-- Design: the owner's Figma page "Numbers" (5 frames, 1920×1080, one programme per frame) and the owner's
+         storytelling brief. With motion on, the stage is pinned and scrolling moves through the five programmes:
+         the old programme leaves, the photo in the grey arch cross-fades and the wave takes the new programme's
+         colour, then the new programme arrives and its figures count up. After Edraak the page carries on.
+         ARTWORK: the owner's Figma "Frame 7" (node 18-1854): grey arch (photo), one wave (programme colour), and a
+         green and a red line behind the text. Same shapes in every programme; transparent, no background panel.
+         Without JS or with reduced motion: all five programmes are listed at once, no pin.
+         PHOTOS: one transparent cut-out per programme (images/glance/*.webp, made from the owner's PNGs in images/;
+         never link those PNG sources). Each is 880 wide, right edge at x 1920, bottom edge at y 1080. They are
+         decorative (the band is aria-hidden): the figures carry the content. -->
+    <section class="glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="glance__stage">
+        <!-- Lines from the same Figma frame, across the whole stage behind the text (scroll story only).
+             Sized like the artwork below, so the two line up. They drift like every deco-line. -->
+        <svg class="glance__lines" viewBox="0 0 1920 1080" preserveAspectRatio="xMaxYMax slice" aria-hidden="true" focusable="false">
+          <path class="deco-line" d="M1920 95.6C1904.9 164.5 1841 212.5 1775.2 237.9C1709.4 263.3 1638.1 272.5 1572.8 299.2C1530.3 316.6 1490 341.4 1444.7 348.4C1414 353.2 1382.5 349.4 1351.5 352.2C1273.6 359.3 1253.4 421.2 1213.7 477.2C1181.6 522.3 1142.7 564.5 1092.9 590.2C1070.3 601.8 1044.2 609.6 1019.5 603.5C998 598.2 980.5 583.1 962.8 569.8C838.6 476.2 692.7 469.2 544.7 497.2C438.4 517.3 327.9 541.6 223.6 512.7C177.6 499.9 135 477.3 92.5 455.4C61.8 439.6 30.9 424 -0.1 408.8" stroke="#00806e" fill="none"/>
+          <g class="deco-line" stroke="#e54460" fill="none">
+            <path d="M927 215C1224.6 308 1716.2 419.4 1919.9 295.8"/>
+            <path d="M898.8 205.5C901.4 206.3 907.6 208.8 910.2 209.7"/>
+            <path d="M-0.1 566.5C-0.1 566.5 84.5 334 219.4 323.1C354.2 312.2 570.5 68.8 705.3 134.2C734 148.1 792.9 171 870.7 196.8C874.6 198.1 878.4 199.4 882.4 200.7"/>
+          </g>
+        </svg>
+        <div class="glance__inner">
+          <h2 class="glance__title" id="glance-title">
+            <span class="glance__title-1">2026</span>
+            <span class="glance__title-2">At a glance</span>
+          </h2>
+
+          <!-- Progress through the five programmes (shown only in the scroll story) -->
+          <nav class="glance__steps" aria-label="Programmes">
+            <button class="glance__step glance__step--iqrali" type="button"><span>Iqrali</span></button>
+            <button class="glance__step glance__step--platform" type="button"><span>Iqrali Platform</span></button>
+            <button class="glance__step glance__step--parent" type="button"><span>Parent Education Program</span></button>
+            <button class="glance__step glance__step--read" type="button"><span>Read</span></button>
+            <button class="glance__step glance__step--edraak" type="button"><span>Edraak</span></button>
+          </nav>
+
+          <div class="glance__scenes">
+            <div class="glance__scene glance__scene--iqrali">
+              <h3 class="glance__name">Iqrali</h3>
+              <ul class="glance__figures">
+                <li><span class="glance__num" data-value="42620"><span class="glance__num-final"><bdi>42,620</bdi></span></span> <span class="glance__label">Children reached</span></li>
+                <li><span class="glance__num" data-value="33357"><span class="glance__num-final"><bdi>33,357</bdi></span></span> <span class="glance__label">Caregivers reached</span></li>
+                <li><span class="glance__num" data-value="88983"><span class="glance__num-final"><bdi>88,983</bdi></span></span> <span class="glance__label">Books distributed</span></li>
+              </ul>
+            </div>
+            <div class="glance__scene glance__scene--platform">
+              <h3 class="glance__name">Iqrali Platform</h3>
+              <ul class="glance__figures">
+                <li><span class="glance__num" data-value="12652"><span class="glance__num-final"><bdi>12,652</bdi></span></span> <span class="glance__label">App users</span></li>
+                <li><span class="glance__num" data-value="98904"><span class="glance__num-final"><bdi>98,904</bdi></span></span> <span class="glance__label">Website visits</span></li>
+              </ul>
+            </div>
+            <div class="glance__scene glance__scene--parent">
+              <h3 class="glance__name">Parent Education Program</h3>
+              <ul class="glance__figures">
+                <li><span class="glance__num" data-value="45863"><span class="glance__num-final"><bdi>45,863</bdi></span></span> <span class="glance__label">Caregivers registered</span></li>
+              </ul>
+            </div>
+            <div class="glance__scene glance__scene--read">
+              <h3 class="glance__name">READ</h3>
+              <ul class="glance__figures">
+                <li><span class="glance__num" data-value="159307"><span class="glance__num-final"><bdi>159,307</bdi></span></span> <span class="glance__label">Books distributed</span></li>
+                <li><span class="glance__num" data-value="400350"><span class="glance__num-final"><bdi>400,350</bdi></span></span> <span class="glance__label">Books borrowed from libraries</span></li>
+                <li><span class="glance__numline"><span class="glance__approx">Approximately</span> <span class="glance__num" data-value="75000"><span class="glance__num-final"><bdi>75,000</bdi></span></span></span> <span class="glance__label">Students benefited</span></li>
+                <li><span class="glance__num" data-value="102"><span class="glance__num-final"><bdi>102</bdi></span></span> <span class="glance__label">Full libraries renovated</span></li>
+              </ul>
+            </div>
+            <div class="glance__scene glance__scene--edraak">
+              <h3 class="glance__name">Edraak</h3>
+              <ul class="glance__figures">
+                <li><span class="glance__num" data-value="11" data-suffix=" million+"><span class="glance__num-final"><bdi>11 million+</bdi></span></span> <span class="glance__label">Registered learners</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom artwork, from the owner's Figma frame "Frame 7" (node 18-1854, 1920×1080): each programme's photo
+             (a cut-out, aligned right) and the wave in front, which takes the programme's colour. viewBox = the frame's bottom band
+             (y 559–1080), stretched across the whole width. Transparent: no background panel. -->
+        <div class="glance__visual" aria-hidden="true">
+          <svg class="glance__art" viewBox="0 559 1920 521" preserveAspectRatio="xMaxYMax slice" focusable="false">
+            <!-- One photo per programme: transparent cut-outs, aligned right, rising above the strip (bottom hidden by the wave) -->
+              <g class="glance__photo"><image href="images/glance/iqrali-1400.webp" x="1040" y="463.7" width="880" height="616.3"/></g>
+              <g class="glance__photo"><image href="images/glance/iqrali-platform-1400.webp" x="1040" y="448.1" width="880" height="631.9"/></g>
+              <g class="glance__photo"><image href="images/glance/parent-education-1400.webp" x="1040" y="440.2" width="880" height="639.8"/></g>
+              <g class="glance__photo"><image href="images/glance/read-1400.webp" x="1040" y="464.9" width="880" height="615.1"/></g>
+              <g class="glance__photo"><image href="images/glance/edraak-858.webp" x="1040" y="449.2" width="880" height="630.8"/></g>
+            <path class="glance__wave" d="M459.76 880.91C311.84 906.17 90.95 989.48 -1 1027.98V1080H1919V1070.34C1719.1 1055.95 1412.26 989.61 1346.3 975.62C1282.33 960.84 1077.94 912.88 929.52 883.71C687.14 839.35 507.74 872.12 459.76 880.91Z"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FROM EVIDENCE TO IMPACT ===================== -->
+    <!-- Design: the owner's Figma "Frame 8" (node 25-16672) and the owner's briefs (horizontal scroll; then
+         "Refine the Vision, Mission & Values storytelling section"). Copy: PDF page 10, verbatim.
+         Editorial grid: headline top left; each scene = title (left) + description (right); a chapter rail at the
+         bottom. With motion on, the stage is pinned, the scenes slide right to left (snapping to each) and the
+         stage colour blends from scene to scene. Without JS or with reduced motion: the scenes are stacked. -->
+    <section class="evidence" id="from-evidence-to-impact" aria-labelledby="evidence-title">
+      <div class="evidence__stage">
+        <!-- Two of the report's drifting lines, routed around the text (white below it, charcoal above) -->
+        <svg class="evidence__lines" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+          <path class="deco-line" d="M-20 940C300 860 560 900 860 850C1160 800 1300 790 1560 760C1720 740 1840 700 1940 650" stroke="#ffffff" fill="none"/>
+          <path class="deco-line" d="M-20 260C200 300 380 380 640 380C900 380 1020 260 1300 230C1540 200 1760 260 1940 220" stroke="#3c3c3b" stroke-opacity=".35" fill="none"/>
+        </svg>
+        <h2 class="evidence__title" id="evidence-title">
+          <span>From evidence</span>
+          <span>to impact</span>
+        </h2>
+        <div class="evidence__window">
+          <div class="evidence__track">
+            <article class="evidence__panel evidence__panel--vision" aria-labelledby="evidence-vision">
+              <h3 class="evidence__heading" id="evidence-vision"><span>Our</span> <span>vision</span></h3>
+              <p class="evidence__text">Every child reads fluently in Arabic with comprehension.</p>
+            </article>
+            <article class="evidence__panel evidence__panel--mission" aria-labelledby="evidence-mission">
+              <h3 class="evidence__heading" id="evidence-mission"><span>Our</span> <span>mission</span></h3>
+              <p class="evidence__text">We identify educational gaps, design solutions and provide data and evidence that support better decisions in and beyond the classroom.</p>
+            </article>
+            <article class="evidence__panel evidence__panel--values" aria-labelledby="evidence-values">
+              <h3 class="evidence__heading" id="evidence-values"><span>Our</span> <span>values</span></h3>
+              <p class="evidence__text">Collaboration, trust, innovation, excellence and empowerment guide every stage of our work.</p>
+            </article>
+          </div>
+        </div>
+        <!-- Chapter rail (scroll story only): the line fills with progress; each name jumps to its scene -->
+        <nav class="evidence__rail" aria-label="Vision, mission and values">
+          <span class="evidence__rail-fill" aria-hidden="true"></span>
+          <button class="evidence__chapter" type="button">Our vision</button>
+          <button class="evidence__chapter" type="button">Our mission</button>
+          <button class="evidence__chapter" type="button">Our values</button>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ===================== OUR APPROACH (screen 6) ===================== -->
+    <!-- Brief: "Redesign the Our Approach Section – Editorial Sequential Layout" (replaces the earlier pinned
+         circle story). Copy: PDF page 11, verbatim (v2: the intro and the 7 stage titles; v2 has no stage descriptions). An oversized numbered index: seven rows, number left, title and
+         description right, thin dividers between rows. Normal scrolling; with motion on, each row reveals as it
+         arrives (divider draws, number rises, title slides in, description follows).
+         ARTWORK: placeholder waves in the report's colours, until the owner supplies the PDF page 11 artwork. -->
+    <section class="approach" id="our-approach" aria-labelledby="approach-title">
+      <div class="approach__stage">
+        <h2 class="approach__title" id="approach-title"><span>Our</span> <span>approach</span></h2>
+
+        <p class="approach__lead">QRF works through a continuous cycle that begins and ends with evidence. We use existing knowledge to identify educational gaps, conduct research to understand them, and design and test appropriate interventions and programs. What we learn through implementation strengthens the evidence base, informs decisions, and shapes the next cycle of action.</p>
+        <ol class="approach__steps">
+            <li class="approach__row">
+              <span class="approach__rule" aria-hidden="true"></span>
+              <span class="approach__num" aria-hidden="true"><span>01</span></span>
+              <div class="approach__body">
+                <h3 class="approach__heading">Identify priority gaps through existing evidence</h3>
+              </div>
+            </li>
+            <li class="approach__row">
+              <span class="approach__rule" aria-hidden="true"></span>
+              <span class="approach__num" aria-hidden="true"><span>02</span></span>
+              <div class="approach__body">
+                <h3 class="approach__heading">Research learning gaps and understand underlying barriers</h3>
+              </div>
+            </li>
+            <li class="approach__row">
+              <span class="approach__rule" aria-hidden="true"></span>
+              <span class="approach__num" aria-hidden="true"><span>03</span></span>
+              <div class="approach__body">
+                <h3 class="approach__heading">Design, test and refine evidence-informed solutions</h3>
+              </div>
+            </li>
+            <li class="approach__row">
+              <span class="approach__rule" aria-hidden="true"></span>
+              <span class="approach__num" aria-hidden="true"><span>04</span></span>
+              <div class="approach__body">
+                <h3 class="approach__heading">Integrate solutions into existing systems and services</h3>
+              </div>
+            </li>
+            <li class="approach__row">
+              <span class="approach__rule" aria-hidden="true"></span>
+              <span class="approach__num" aria-hidden="true"><span>05</span></span>
+              <div class="approach__body">
+                <h3 class="approach__heading">Monitor outcomes, learn and continuously adapt</h3>
+              </div>
+            </li>
+            <li class="approach__row">
+              <span class="approach__rule" aria-hidden="true"></span>
+              <span class="approach__num" aria-hidden="true"><span>06</span></span>
+              <div class="approach__body">
+                <h3 class="approach__heading">Scale proven approaches and influence policy and practice</h3>
+              </div>
+            </li>
+            <li class="approach__row">
+              <span class="approach__rule" aria-hidden="true"></span>
+              <span class="approach__num" aria-hidden="true"><span>07</span></span>
+              <div class="approach__body">
+                <h3 class="approach__heading">Generate implementation evidence to inform the next cycle</h3>
+              </div>
+            </li>
+        </ol>
+
+        <!-- Layered waves + the report's drifting lines (placeholder for the PDF page 11 artwork) -->
+        <!-- Owner's artwork (images/our-approach-footer.png, 1920×644, transparent; web copies 1920/960 WebP). Never fade or crop it. -->
+        <img class="approach__art" src="images/our-approach-footer-1920.webp"
+             srcset="images/our-approach-footer-960.webp 960w, images/our-approach-footer-1920.webp 1920w" sizes="100vw"
+             width="1920" height="644" alt="" loading="lazy" decoding="async">
+      </div>
+    </section>
+
+    <!-- ===================== BRIDGING THE IMPLEMENTATION GAP ===================== -->
+    <!-- Owner's concept image (2026-12-16), then the owner's changes: no lines, title not fixed. Each line of
+         text brightens as it scrolls into the lower third of the screen (js: buildBridgeReveals).
+         Copy: content/2026_QRF_Impact_Report_v2.md, verbatim: the kicker with its four paragraphs, then the three
+         sub-chapters. Rows: pink heading (columns 1-5) | text (columns 7-12), 1px rules between rows. -->
+    <section class="bridge" id="bridging-the-gap" aria-labelledby="bridge-title">
+      <!-- The two "At a glance" lines (Figma Frame 7: green #00806e, red #e54460 with its small break); they drift like every deco-line -->
+      <svg class="bridge__lines" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+        <path class="deco-line" d="M1920 95.6C1904.9 164.5 1841 212.5 1775.2 237.9C1709.4 263.3 1638.1 272.5 1572.8 299.2C1530.3 316.6 1490 341.4 1444.7 348.4C1414 353.2 1382.5 349.4 1351.5 352.2C1273.6 359.3 1253.4 421.2 1213.7 477.2C1181.6 522.3 1142.7 564.5 1092.9 590.2C1070.3 601.8 1044.2 609.6 1019.5 603.5C998 598.2 980.5 583.1 962.8 569.8C838.6 476.2 692.7 469.2 544.7 497.2C438.4 517.3 327.9 541.6 223.6 512.7C177.6 499.9 135 477.3 92.5 455.4C61.8 439.6 30.9 424 -0.1 408.8" stroke="#00806e" fill="none"/>
+        <g class="deco-line" stroke="#e54460" fill="none">
+          <path d="M927 215C1224.6 308 1716.2 419.4 1919.9 295.8"/>
+          <path d="M898.8 205.5C901.4 206.3 907.6 208.8 910.2 209.7"/>
+          <path d="M-0.1 566.5C-0.1 566.5 84.5 334 219.4 323.1C354.2 312.2 570.5 68.8 705.3 134.2C734 148.1 792.9 171 870.7 196.8C874.6 198.1 878.4 199.4 882.4 200.7"/>
+        </g>
+      </svg>
+      <div class="bridge__inner">
+        <h2 class="bridge__title" id="bridge-title" aria-label="Bridging the implementation gap">
+          <span class="bridge__title-1">Bridging the</span>
+          <span>implementation</span>
+          <span>gap</span>
+        </h2>
+
+        <article class="bridge__row bridge__row--intro" aria-labelledby="bridge-sub-intro">
+          <h3 class="bridge__heading" id="bridge-sub-intro">Behavioral science as a tool for systemic change</h3>
+          <div class="bridge__body">
+            <p>During the 2026 United Nations General Assembly, the Queen Rania Foundation convened education leaders, funders, and practitioners to examine a common problem: why strong evidence and well-designed policies do not always translate into meaningful change.</p>
+            <p>The discussion, <cite>Bridging the Implementation Gap: Behavioral Science as a Tool for Systemic Change</cite>, focused on the space between what people know, what they intend to do, and what they are able to sustain in practice.</p>
+            <p>When a program falls short of its expected results, the usual response is to increase communications, provide more training, or repeat the message. This assumes people fail to act because they lack information or motivation. Yet awareness does not always lead to action. Parents may value reading with their children, and teachers may support new practices, but still struggle with the time, energy, or resources to follow through. Often, the implementation gap reflects a mismatch between how a program is designed and how people actually live and work.</p>
+            <p>Behavioral science offers a disciplined way to investigate that mismatch. Instead of beginning with a preferred solution, it starts by asking who needs to act, what pressures shape their decisions, what makes the desired action difficult, and how the environment can make it easier to begin and repeat.</p>
+          </div>
+        </article>
+
+        <article class="bridge__row" aria-labelledby="bridge-sub-designing">
+          <span class="bridge__rule" aria-hidden="true"></span>
+          <h3 class="bridge__heading" id="bridge-sub-designing">Designing around people’s lives</h3>
+          <div class="bridge__body">
+            <p>Behavioral science investigates that mismatch by asking what makes a desired action hard, and how the environment can make it easier.</p>
+            <p>QRF applied this directly to Iqrali, its national early-literacy program. Rather than asking busy parents to start a brand-new routine, QRF integrated Iqrali into The Ministry of Health vaccination centers, a trusted service families already visit. Instead of overwhelming parents with advice or promising distant educational payoffs, the program offers manageable actions and focuses on an immediate reward: a fun, quiet moment of connection with their child.</p>
+          </div>
+        </article>
+
+        <article class="bridge__row" aria-labelledby="bridge-sub-funding">
+          <span class="bridge__rule" aria-hidden="true"></span>
+          <h3 class="bridge__heading" id="bridge-sub-funding">Funding learning<br> and adaptation</h3>
+          <div class="bridge__body">
+            <p>Behaviorally informed work takes time to listen, test, and adapt, requiring funders to support research and community engagement alongside delivery. The Van Leer Foundation’s partnership with QRF reflects this approach, supporting both the application of behavioral science in Iqrali and broader organizational capacity, while a collaboration with the Education Endowment Foundation translated those lessons into a practical guide for other programs.</p>
+          </div>
+        </article>
+
+        <article class="bridge__row" aria-labelledby="bridge-sub-limits">
+          <span class="bridge__rule" aria-hidden="true"></span>
+          <h3 class="bridge__heading" id="bridge-sub-limits">Knowing<br> the limits</h3>
+          <div class="bridge__body">
+            <p>Behavioral science cannot replace missing services or fix structural barriers. Responsible practice starts by diagnosing whether a problem is behavioral, structural, to build solutions that actually fit peoples’ lives.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== STARTING EARLY – IQRALI (Literacy chapter) ===================== -->
+    <!-- Built 2026-12-16. No owner design file: Mobbin refs (Metalab stat rows, Fiasco text + figures, Upwork quote).
+         Copy: content/2026_QRF_Impact_Report_v2.md ("# Literacy" > "## Starting Early - Iqrali"), verbatim.
+         Same 12-column rows as "Bridging": coral heading (Iqrali's colour from "At a glance") | text.
+         The 63% vs 21% result is drawn as two bars (the numbers stay as text). Tameem's story and the midwife's
+         quote sit on a haze panel. PHOTOS: none yet (waiting for the owner). -->
+    <section class="iqrali" id="starting-early-iqrali" aria-labelledby="iqrali-title">
+      <div class="iqrali__inner">
+        <header class="iqrali__head">
+          <div>
+            <h2 class="iqrali__title" id="iqrali-title" aria-label="Starting early – Iqrali">
+              <span class="iqrali__title-1">Starting early</span>
+              <span>Iqrali <span class="iqrali__title-ar" lang="ar" dir="rtl">(اقرأ لي)</span></span>
+            </h2>
+          </div>
+        </header>
+
+        <article class="iqrali__row iqrali__row--intro" aria-labelledby="iqrali-home">
+          <h3 class="iqrali__heading" id="iqrali-home">Reading begins at home</h3>
+          <div class="iqrali__body">
+            <p>The foundations for language, learning and connection are built long before a child enters school. QRF works with parents and caregivers during these earliest years, helping them create daily reading habits with their children from birth to age five.</p>
+          </div>
+        </article>
+
+        <article class="iqrali__row" aria-labelledby="iqrali-read-to-me">
+          <span class="iqrali__rule" aria-hidden="true"></span>
+          <h3 class="iqrali__heading" id="iqrali-read-to-me">Iqrali<br> (Read to Me)</h3>
+          <div class="iqrali__body">
+            <p>Iqrali is a national social and behavior change program that encourages and enables parents and caregivers to read with their children from birth to age five. It brings together communications, free books, trusted messengers, community support and digital tools to help families begin and sustain the habit of shared reading.</p>
+            <!-- Owner's logo (QRF + Iqrali, 800x333, transparent); under this row's text (owner, 2026-12-16) -->
+            <img class="iqrali__logo" src="images/logo-iqrali.png" alt="Iqrali, a Queen Rania Foundation program" width="800" height="333" loading="lazy" decoding="async">
+          </div>
+        </article>
+
+        <article class="iqrali__row" aria-labelledby="iqrali-systems">
+          <span class="iqrali__rule" aria-hidden="true"></span>
+          <h3 class="iqrali__heading" id="iqrali-systems">Reaching families through trusted systems</h3>
+          <div class="iqrali__body">
+            <p>Iqrali is delivered through several complementary channels. Vaccination centres allow midwives and health workers to introduce reading at moments when families are already seeking support for their young children. Community-based organizations create space for guided sessions, discussion and follow-up. Digital tools provide stories, activities and encouragement that families can access from home.</p>
+            <figure class="iqrali__compare">
+              <div class="iqrali__bars" aria-hidden="true">
+                <div class="iqrali__bar iqrali__bar--iqrali" style="--share: .63">
+                  <span class="iqrali__bar-value"><span class="countup" data-value="63" data-suffix="%"><bdi>63%</bdi></span></span>
+                  <span class="iqrali__bar-track"><span class="iqrali__bar-fill"></span></span>
+                  <span class="iqrali__bar-label">Iqrali</span>
+                </div>
+                <div class="iqrali__bar iqrali__bar--comparison" style="--share: .21">
+                  <span class="iqrali__bar-value"><span class="countup" data-value="21" data-suffix="%"><bdi>21%</bdi></span></span>
+                  <span class="iqrali__bar-track"><span class="iqrali__bar-fill"></span></span>
+                  <span class="iqrali__bar-label">Comparison group</span>
+                </div>
+              </div>
+              <figcaption>Iqrali contributed to stronger home reading habits, with 63% of previously non-reading mothers starting to read to their children, compared to 21% in the comparison group.</figcaption>
+            </figure>
+          </div>
+          <ul class="iqrali__stats">
+            <li class="iqrali__stat"><span class="iqrali__stat-num"><span class="countup" data-value="42620"><bdi>42,620</bdi></span></span> <span class="iqrali__stat-label">children reached</span></li>
+            <li class="iqrali__stat"><span class="iqrali__stat-num"><span class="countup" data-value="33357"><bdi>33,357</bdi></span></span> <span class="iqrali__stat-label">caregivers reached</span></li>
+            <li class="iqrali__stat"><span class="iqrali__stat-num"><span class="countup" data-value="88983"><bdi>88,983</bdi></span></span> <span class="iqrali__stat-label">books distributed to families</span></li>
+          </ul>
+        </article>
+
+        <article class="iqrali__row" aria-labelledby="iqrali-aqaba">
+          <span class="iqrali__rule" aria-hidden="true"></span>
+          <h3 class="iqrali__heading" id="iqrali-aqaba">Aqaba: Building an integrated model for scale</h3>
+          <div class="iqrali__body">
+            <p>In 2026, QRF began expanding Iqrali across Aqaba Governorate; with partners from the Aqaba Special Economic Zone Authority and Aqaba Development Corporation. The model brings together vaccination centres, community organizations, communications and digital resources, creating multiple opportunities for families to encounter the same clear behavior: read with your child regularly from birth.</p>
+            <p>The process of scaling in Aqaba will also inform the national social and behavior change campaign planned for 2027. By testing messages, delivery channels and community activations in context, QRF can learn what resonates, where families experience friction and what support makes shared reading easier to sustain.</p>
+          </div>
+        </article>
+
+        <article class="iqrali__row" aria-labelledby="iqrali-digital">
+          <span class="iqrali__rule" aria-hidden="true"></span>
+          <h3 class="iqrali__heading" id="iqrali-digital">A digital companion for the reading journey</h3>
+          <div class="iqrali__body">
+            <p>The Iqrali app offers Arabic stories, activities and practical support for parents. Its features are designed to make the reading experience engaging while helping families set goals, track progress and return to reading over time.</p>
+            <p>The app also provides an AI coach to assist parents throughout the journey, creates personalized stories for children, and coaches parents on how to read in a way that engages and excites children.</p>
+          </div>
+          <ul class="iqrali__stats">
+            <li class="iqrali__stat"><span class="iqrali__stat-num"><span class="countup" data-value="98904"><bdi>98,904</bdi></span></span> <span class="iqrali__stat-label">website visits</span></li>
+            <li class="iqrali__stat"><span class="iqrali__stat-num"><span class="countup" data-value="12652"><bdi>12,652</bdi></span></span> <span class="iqrali__stat-label">Iqrali app users</span></li>
+            <li class="iqrali__stat"><span class="iqrali__stat-num"><span class="countup" data-value="5243"><bdi>5,243</bdi></span></span> <span class="iqrali__stat-label">registered accounts</span></li>
+          </ul>
+        </article>
+
+        <article class="iqrali__row iqrali__row--recognition" aria-labelledby="iqrali-recognition">
+          <span class="iqrali__rule" aria-hidden="true"></span>
+          <h3 class="iqrali__heading" id="iqrali-recognition">Global<br> recognition</h3>
+          <div class="iqrali__body">
+            <p>Iqrali was selected for the HundrED Global Collection 2027, recognizing it as one of the world’s most impactful and scalable innovations in education. The program was selected from more than 800 submissions through a process involving over 250 HundrED academy members and 3,590 reviews, followed by assessment by the HundrED research team.</p>
+            <p>This recognition builds on Iqrali’s journey through the WISE Prize for Education and reflects growing international interest in solutions that combine evidence, behavioral insight, contextual understanding and a credible pathway to scale.</p>
+            <!-- Owner's HundrED badge (334x334, transparent; file was logo-hunderED.png); under the text (owner, 2026-12-16) -->
+            <img class="iqrali__badge" src="images/logo-hundred.png" alt="Selected for the HundrED Global Collection 2027" width="334" height="334" loading="lazy" decoding="async">
+          </div>
+        </article>
+        <article class="iqrali__row" aria-labelledby="iqrali-tameem">
+          <span class="iqrali__rule" aria-hidden="true"></span>
+          <h3 class="iqrali__heading" id="iqrali-tameem">Tameem’s story: From three books to a home library</h3>
+          <div class="iqrali__body">
+            <p>When Tameem’s mother attended an Iqrali session at a community centre, reading was not yet a regular part of life with her four-year-old son. She left the session with practical information and three storybooks.</p>
+            <p>One of the books quickly became Tameem’s favourite. He kept it beside his bed and asked to read it every day. With each reading, he noticed new details, changed characters’ names and asked questions that carried the conversation beyond the words on the page.</p>
+            <p>The session also changed how his mother approached familiar stories. Rather than repeating the same text, she would ask Tameem to look at the pictures, imagine scenarios and connect the story with daily life.</p>
+            <p>Seeing his excitement for books encouraged her to buy more books. Their collection grew from three books to 25. As Tameem prepared to begin kindergarten, he wanted to take stories with him to read to his friends.</p>
+            <p>For this family, a gift of a few books, practical guidance on how to read to children, enabled them to read regularly and adopt a new reading habit.</p>
+          </div>
+        </article>
+        <!-- Testimonial: the shared voice card (.voice, see CLAUDE.md "Testimonials"). -->
+        <div class="voice" role="group" aria-labelledby="iqrali-voices">
+          <svg class="voice__mark" viewBox="0 0 92 80" aria-hidden="true" focusable="false"><path d="M0 0h40v40c0 22-11 35-31 40l-5-11c10-4 15-11 15-21H0z"/><path d="M52 0h40v40c0 22-11 35-31 40l-5-11c10-4 15-11 15-21H52z"/></svg>
+          <h3 class="voice__label" id="iqrali-voices">Frontline voices</h3>
+          <div class="voice__deck">
+            <figure class="voice__item">
+              <blockquote class="voice__quote">
+                <p>“Seeing parents move from questioning why they should read to their babies to actively asking for more books has been one of the most rewarding parts of the experience.”</p>
+              </blockquote>
+              <figcaption class="voice__cite"><strong>Suha,</strong> midwife participating in the Iqrali vaccination-centre intervention</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ===================== PARENT EDUCATION PROGRAM (Literacy chapter, after Iqrali) ===================== -->
+    <!-- Copy: v2 "## Parent Education Program", verbatim (v2 has no sub-headings). Built 2026-12-16, no owner design
+         file. The opening paragraph stays beside the text (sticky on desktop); the two delivery models sit as a
+         pair (peach bars); 45,863 in the page-wide statistics style, the 11% sentence as body text; Ahlam's words in a voice card, as Iqrali's.
+         PHOTOS: none yet (asked the owner). -->
+    <section class="parent" id="parent-education-program" aria-labelledby="parent-title">
+      <div class="parent__inner">
+        <h2 class="parent__title" id="parent-title" aria-label="Parent Education Program">
+          <span class="parent__title-1">Parent education</span>
+          <span>program</span>
+        </h2>
+
+        <div class="parent__row">
+          <p class="parent__lead">The Parent Education Program equips caregivers of children from birth to age five with practical, evidence-informed guidance to support early learning and development at home.</p>
+          <div class="parent__body">
+            <p>The program translates early-years knowledge into manageable actions that parents can use through play, conversation and everyday routines. It is offered through two models:</p>
+            <ul class="parent__models">
+              <li class="parent__model"><span class="parent__model-bar" aria-hidden="true"></span><p>A self-led WhatsApp experience that parents can complete at their own pace.</p></li>
+              <li class="parent__model"><span class="parent__model-bar" aria-hidden="true"></span><p>Guided WhatsApp groups supported by trained educators from the Ministry of Islamic Affairs, combining structured content with encouragement and peer interaction.</p></li>
+            </ul>
+            <ul class="parent__stats">
+              <li class="parent__stat"><span class="parent__stat-num"><span class="countup" data-value="45863"><bdi>45,863</bdi></span></span> <span class="parent__stat-label">caregivers registered</span></li>
+            </ul>
+            <p>Evidence from the program found that on average, participating parents performed <strong>11% better in their interactions with their children than peers who did not receive the program</strong>.</p>
+            <p>Parents describe the change in simple, everyday terms: becoming more patient and responsive with their children, having more meaningful conversations, involving children in daily activities, using play more intentionally and feeling more confident in responding to their children’s needs.</p>
+          </div>
+        </div>
+        <!-- Testimonial: the shared voice card (.voice). v2 gives this quote no label, so the card has none. -->
+        <div class="voice" role="group" aria-label="Ahlam Abdelrazzaq">
+          <svg class="voice__mark" viewBox="0 0 92 80" aria-hidden="true" focusable="false"><path d="M0 0h40v40c0 22-11 35-31 40l-5-11c10-4 15-11 15-21H0z"/><path d="M52 0h40v40c0 22-11 35-31 40l-5-11c10-4 15-11 15-21H52z"/></svg>
+          <div class="voice__deck">
+            <figure class="voice__item">
+              <blockquote class="voice__quote">
+                <p>“This program helped me see what I’m capable of and reminded me that learning starts at home. I’m proud to be my daughter’s first teacher.</p>
+                <p>My daughter rarely joined conversations before. Once I tried what I learned, we started having real conversations, and she began suggesting activities we could do together. The WhatsApp course was easy to follow, and I could listen whenever it suited me, without pressure.</p>
+                <p>I’d recommend it to every mother. I feel more confident as a parent, we talk more, and our days are calmer. I manage my time better and feel less stressed.”</p>
+              </blockquote>
+              <figcaption class="voice__cite"><strong>Ahlam Abdelrazzaq,</strong> mother of five-year-old girl</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ===================== READ: GROWING A SCHOOL READING CULTURE (Literacy chapter, after Parent Education) ===================== -->
+    <!-- Copy: v2 "## READ: Growing a School Reading Culture", verbatim, sub-headings in v2 order. Built 2026-12-16,
+         no owner design file. Same 12-column rows as Iqrali; READ's colour from "At a glance" (--info-pink).
+         "Classroom Reading Corners" (one quote) is a voice card, as Iqrali's "Frontline voices".
+         MISSING: v2's second paragraph of "Supporting Different Learners" stops mid-sentence ("...flexible learning
+         environments, places where"); left out until the owner sends the full text. PHOTOS: none yet. -->
+    <section class="read" id="read" aria-labelledby="read-title">
+      <div class="read__inner">
+        <h2 class="read__title" id="read-title" aria-label="READ: Growing a School Reading Culture">
+          <span class="read__title-1">READ: Growing<br> a school</span>
+          <span>reading culture</span>
+        </h2>
+
+        <article class="read__row read__row--intro" aria-labelledby="read-books">
+          <h3 class="read__heading" id="read-books">Books, schools and reading culture</h3>
+          <div class="read__body">
+            <p>Access to books matters, but access alone does not create a reading culture. Children also need inviting spaces, regular opportunities to choose and discuss stories, and educators who make reading part of school life.</p>
+            <p>READ works with schools to strengthen these conditions through full-scale libraries, classroom reading corners and mobile reading models. It combines physical resources with training, coaching and practical support for the educators who bring these spaces to life.</p>
+            <p>A Randomised Controlled Trial across 30 schools showed stronger reading environments in READ schools, with fully operational libraries, more frequent reading sessions, and students borrowing 2.3 times more books than their peers in comparison schools.</p>
+          </div>
+        </article>
+
+        <article class="read__row" aria-labelledby="read-impact">
+          <span class="read__rule" aria-hidden="true"></span>
+          <h3 class="read__heading" id="read-impact">READ impact</h3>
+          <div class="read__body">
+            <ul class="read__stats">
+              <li class="read__stat"><span class="read__stat-num"><span class="countup" data-value="75335"><bdi>75,335</bdi></span></span> <span class="read__stat-label">students benefited</span></li>
+              <li class="read__stat"><span class="read__stat-num"><span class="countup" data-value="159307"><bdi>159,307</bdi></span></span> <span class="read__stat-label">books distributed</span></li>
+              <li class="read__stat"><span class="read__stat-num"><span class="countup" data-value="400350"><bdi>400,350</bdi></span></span> <span class="read__stat-label">books borrowed</span></li>
+              <li class="read__stat"><span class="read__stat-num"><span class="countup" data-value="102"><bdi>102</bdi></span></span> <span class="read__stat-label">full libraries renovated</span></li>
+              <li class="read__stat"><span class="read__stat-num"><span class="countup" data-value="360"><bdi>360</bdi></span></span> <span class="read__stat-label">classroom reading corners</span></li>
+              <li class="read__stat"><span class="read__stat-num"><span class="countup" data-value="5"><bdi>5</bdi></span></span> <span class="read__stat-label">hybrid reading libraries</span></li>
+              <li class="read__stat"><span class="read__stat-num"><span class="countup" data-value="11"><bdi>11</bdi></span></span> <span class="read__stat-label">governorates</span>
+                <span class="read__places">Amman, Ajloun, Balqa, Al-Karak, Jerash, Madaba, Tafilah, Aqaba, Ma'an, Zarqa, and Irbid</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="read__row" aria-labelledby="read-spaces">
+          <span class="read__rule" aria-hidden="true"></span>
+          <h3 class="read__heading" id="read-spaces">Spaces children enjoy</h3>
+          <div class="read__body">
+            <p>Teachers and supervisors describe a shift in students’ relationship with reading. Children who once rarely visited the library began asking to go, borrowing several books each week and taking stories home to share.</p>
+          </div>
+        </article>
+        <article class="read__row" aria-labelledby="read-learners">
+          <span class="read__rule" aria-hidden="true"></span>
+          <h3 class="read__heading" id="read-learners">Supporting different learners</h3>
+          <div class="read__body">
+            <p>Teachers also observed that reading spaces can help students participate in different ways. Accessible and visually engaging stories supported children experiencing learning difficulties, while students who completed classroom work early could choose a book rather than becoming disengaged.</p>
+            <!-- v2's next paragraph is cut off in the source ("In this way, reading corners became both literacy
+                 resources and flexible learning environments, places where"): waiting for the owner's full text. -->
+          </div>
+        </article>
+        <!-- Testimonials from "Spaces children enjoy" and "Classroom reading corners": the shared voice card (.voice) with four quotes (Areej added to the group, owner 2026-12-16). With JS and
+             motion it becomes a scroll carousel (main.js buildVoices): the card stays, only the quote changes, and the
+             stepper under the name shows / jumps to each one. Without JS or with reduced motion: all three, stacked. -->
+        <div class="voice voice--turn" role="group" aria-label="Testimonials">
+          <svg class="voice__mark" viewBox="0 0 92 80" aria-hidden="true" focusable="false"><path d="M0 0h40v40c0 22-11 35-31 40l-5-11c10-4 15-11 15-21H0z"/><path d="M52 0h40v40c0 22-11 35-31 40l-5-11c10-4 15-11 15-21H52z"/></svg>
+          <div class="voice__deck">
+            <figure class="voice__item">
+              <blockquote class="voice__quote"><p>“Today, library sessions have become something students genuinely look forward to and engage with far more enthusiastically than they did at the beginning of the program. For me, this reflects how much the program has achieved, from simply introducing students to the library to building a genuine connection with books, stories, and reading.”</p></blockquote>
+              <figcaption class="voice__cite"><strong>Rudayna Almomani,</strong> READ Supervisor</figcaption>
+            </figure>
+            <figure class="voice__item">
+              <blockquote class="voice__quote"><p>“When a project succeeds, its impact is visible in the students, and in the teachers too. We have learned to bring stories to life by varying our tone, using facial expressions, and even imitating animal sounds. Seeing the joy on the students’ faces has transformed the way we read with them.”</p></blockquote>
+              <figcaption class="voice__cite"><strong>Rawan Zghelat,</strong> teacher from Alkarak</figcaption>
+            </figure>
+            <figure class="voice__item">
+              <blockquote class="voice__quote"><p>“Seeing the project’s positive impact on students motivated me to continue, even without supervision and beyond the project’s formal duration. The library session has now become an essential part of our work as Arabic language teachers.”</p></blockquote>
+              <figcaption class="voice__cite"><strong>Ali Alfaouri,</strong> teacher from Madaba</figcaption>
+            </figure>
+            <figure class="voice__item">
+              <blockquote class="voice__quote">
+                <p>“The Reading Corner gives students much more than access to stories. Through reading, they are introduced to different cultures and traditions, while stories help bring our heritage to life. Reading also develops their imagination, strengthens their language skills, and expands their vocabulary.”</p>
+                <p>“As part of one activity, I asked my students to take on the role of a traditional storyteller, or ‘Hakawati.’ They dressed up as the character and practiced telling a story to their classmates in the same expressive style.”</p>
+              </blockquote>
+              <figcaption class="voice__cite"><strong>Areej Yaseen,</strong> Arabic teacher at Alkarama School</figcaption>
+            </figure>
+          </div>
+          <nav class="voice__steps" aria-label="Testimonials">
+            <button class="voice__step" type="button" aria-current="step"><span>Rudayna Almomani</span></button>
+            <button class="voice__step" type="button"><span>Rawan Zghelat</span></button>
+            <button class="voice__step" type="button"><span>Ali Alfaouri</span></button>
+            <button class="voice__step" type="button"><span>Areej Yaseen</span></button>
+          </nav>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================== EVIDENCE CHAPTERS (after READ, before Partners) ===================== -->
+    <!-- Built 2026-12-16, no owner design files. Copy: v2 "# Evidence" and "## Edraak", verbatim, headings in v2
+         order (sentence case in the HTML, uppercase by CSS). One shared chapter system (.ch, css "Chapters"),
+         programme colour --ch-c (brand green for all four; Edraak is green in "At a glance" too).
+         Mobbin refs: Bumble (events as rule-separated entries), IKEA (a statement with room around it). PHOTOS: none yet. -->
+    <section class="ch ch--haze ch--turn" id="research-and-evidence" aria-labelledby="research-title">
+      <div class="ch__inner">
+        <h2 class="ch__title" id="research-title" aria-label="Research and Evidence Generation">
+          <span class="ch__title-1">Research and</span>
+          <span>evidence generation</span>
+        </h2>
+        <p class="ch__lead ch__lead--intro">Our research aims to generate knowledge to improve literacy learning outcomes in Jordan. It is how we understand educational challenges, test promising approaches and improve decisions about programs and scale.</p>
+
+        <article class="ch__row" aria-labelledby="research-ericc">
+          <span class="ch__rule" aria-hidden="true"></span>
+          <h3 class="ch__heading" id="research-ericc">Education research in conflict and protracted crisis</h3>
+          <div class="ch__body">
+            <p>QRF serves as the Jordan country lead for Education Research in Conflict and Protracted Crisis (ERICC), a multi-country research program funded by the United Kingdom’s Foreign, Commonwealth and Development Office.</p>
+            <p>In 2026, the Pathways for Learning study gathered evidence across 80 public schools, reaching more than 7,200 students, 800 teachers and 80 school principals, alongside classroom observations and qualitative research. The study examines the factors shaping children’s learning and wellbeing.</p>
+            <p>A second study, <cite>Navigating Social Risks and Shocks</cite>, explored pressures affecting Jordan’s education system through data from 812 school principals, focus groups and key informant interviews. Together, the studies are intended to support policy and planning, strengthen system resilience and protect access to quality education during periods of crisis.</p>
+            <p>QRF also contributed to knowledge exchange through ERICC, sharing emerging findings with national and international audiences and supporting dialogue between researchers, policymakers and practitioners.</p>
+          </div>
+        </article>
+
+        <article class="ch__row" aria-labelledby="research-nrs">
+          <span class="ch__rule" aria-hidden="true"></span>
+          <h3 class="ch__heading" id="research-nrs">National reading study</h3>
+          <div class="ch__body">
+            <p>The National Reading Study is generating national evidence on reading in Jordanian public schools. It examines students’ reading skills, habits and motivation, as well as the family, classroom, school and system conditions that influence them.</p>
+            <p>In 2026, data collection was completed across 379 schools. The work included nearly 4,000 student assessments as well as quantitative and qualitative evidence from students, teachers, librarians, school leaders and parents.</p>
+            <p>The findings will help identify where reading support is most needed, inform national policy and strengthen initiatives including READ. More importantly, the study will connect information about student performance with evidence about the environments in which reading develops.</p>
+          </div>
+        </article>
+
+        <article class="ch__row" aria-labelledby="research-nest">
+          <span class="ch__rule" aria-hidden="true"></span>
+          <h3 class="ch__heading" id="research-nest">Youth agency and education systems transformation</h3>
+          <div class="ch__body">
+            <p>Through the Network for Education Systems Transformation (NEST), QRF examined how education systems can better support the skills and agency young people need.</p>
+            <p>QRF established its first Youth Advisory Group, comprising 10 university-level youth (aged 19–26) to ensure authentic partnership. Integrated throughout the research lifecycle, the group members co-designed survey instruments, assisted in interpreting preliminary findings alongside Ministry of Education technical committees, and led dialogue at national dissemination forums. In turn, the experience served as a practical learning platform, equipping young leaders with research literacy, policy analysis skills, and advocacy capabilities.</p>
+          </div>
+        </article>
+
+        <!-- Testing what works: a sub-section of Research in v2 ("### Testing What Works"), folded in as a row
+             (owner, 2026-12-16). v2's subtitle line sits under the heading. -->
+        <article class="ch__row" id="testing-what-works" aria-labelledby="testing-title">
+          <span class="ch__rule" aria-hidden="true"></span>
+          <h3 class="ch__heading" id="testing-title">Testing what works<span class="ch__heading-sub">Building behavioral science capability</span></h3>
+          <div class="ch__body">
+            <p>A cooperation agreement between QRF and the Jordanian Academy for Government Administration (JAGA) established a framework for collaboration in training, capacity building, knowledge exchange, digital learning, and the assessment of training outcomes.</p>
+            <p>As part of this collaboration, and in partnership with GIZ, QRF advanced the application of behavioral science across Jordan’s public sector through two tailored training programs for government leaders and professionals. A total of 20 training rounds were delivered in 2026, focusing on strengthening institutional practices, promoting evidence-informed decision-making, and applying behavioral science to real public sector challenges.</p>
+            <p>The programs received highly positive evaluations, achieving overall scores of 95.71% and 93.9% across the two training types. These results reflect strong assessments of the training content and facilitation, as well as its relevance to Jordan’s public-sector modernization priorities.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="ch ch--turn" id="global-dialogue" aria-labelledby="dialogue-title">
+      <div class="ch__inner">
+        <h2 class="ch__title" id="dialogue-title" aria-label="Contributing to the Global Dialogue">
+          <span class="ch__title-1">Contributing to</span>
+          <span>the global dialogue</span>
+        </h2>
+        <p class="ch__lead ch__lead--intro">QRF participates in global networks and events to exchange knowledge, bring international evidence into local work and ensure that experience from Jordan contributes to wider education debates.</p>
+
+        <article class="ch__row" aria-labelledby="dialogue-united-nations-general-assembly">
+          <span class="ch__rule" aria-hidden="true"></span>
+          <h3 class="ch__heading" id="dialogue-united-nations-general-assembly">United Nations General Assembly</h3>
+          <div class="ch__body">
+            <p>On 23 September 2026, QRF and the Van Leer Foundation convened <cite>Bridging the Implementation Gap: Behavioral Science as a Tool for Systemic Change</cite> in New York.</p>
+            <p>Moderated by QRF CEO Bassem Saad, the discussion brought together perspectives from systems leadership, implementation and funding. It explored how behavioral science can strengthen programs, how funders can create room for learning and adaptation, and where behavioral approaches reach their limits.</p>
+          </div>
+        </article>
+
+        <article class="ch__row" aria-labelledby="dialogue-education-systems-transformation">
+          <span class="ch__rule" aria-hidden="true"></span>
+          <h3 class="ch__heading" id="dialogue-education-systems-transformation">Education systems transformation</h3>
+          <div class="ch__body">
+            <p>At the Global Symposium Series on Collaborative Research and Action for Education Systems Transformation in Vietnam, QRF shared evidence from Jordan alongside partners from Malawi and Pakistan. The discussion focused on the gap between young people’s aspirations and the opportunities they have to influence their education.</p>
+          </div>
+        </article>
+
+        <article class="ch__row" aria-labelledby="dialogue-education-in-crisis-and-displace">
+          <span class="ch__rule" aria-hidden="true"></span>
+          <h3 class="ch__heading" id="dialogue-education-in-crisis-and-displace">Education in crisis and displacement</h3>
+          <div class="ch__body">
+            <p>At the 2026 Comparative and International Education Society Conference in San Francisco, QRF contributed research through ERICC and NEST on pathways to learning, dropout risk and curriculum reform in conflict-affected contexts.</p>
+          </div>
+        </article>
+
+        <article class="ch__row" aria-labelledby="dialogue-arabic-language-and-culture">
+          <span class="ch__rule" aria-hidden="true"></span>
+          <h3 class="ch__heading" id="dialogue-arabic-language-and-culture">Arabic language and culture</h3>
+          <div class="ch__body">
+            <p>QRF participated in the BilAraby gathering in Doha, showcasing Iqrali and contributing to a wider conversation about Arabic language, culture and the role of families in early literacy. QRF and Qatar Foundation share a commitment to making Arabic a language through which every child can learn successfully and engage confidently with their culture.</p>
+          </div>
+        </article>
+
+        <article class="ch__row" aria-labelledby="dialogue-advancing-holistic-early-childho">
+          <span class="ch__rule" aria-hidden="true"></span>
+          <h3 class="ch__heading" id="dialogue-advancing-holistic-early-childho">Advancing holistic early childhood development</h3>
+          <div class="ch__body">
+            <p>QRF participated in the Salzburg Global program exploring ways to better connect the first and second 1,000 days of a child’s life. The program brought together global leaders and practitioners to discuss strengthening early childhood development through integrated support for health, learning, and wellbeing, with a focus on parental engagement and the role of caregivers.</p>
+          </div>
+        </article>
+
+        <article class="ch__row" aria-labelledby="dialogue-engaging-arabic-language-and-lit">
+          <span class="ch__rule" aria-hidden="true"></span>
+          <h3 class="ch__heading" id="dialogue-engaging-arabic-language-and-lit">Engaging Arabic language and literacy experts globally</h3>
+          <div class="ch__body">
+            <p>Together with UCL’s Institute of Education, QRF co-hosted a reception alongside the Child Language Symposium to gather academics and researchers with an interest in Arabic language and literacy. This was an opportunity to connect the community and begin a discussion on the priorities for the field of strengthening the teaching and learning of Arabic in the region.</p>
+          </div>
+        </article>
+
+        <article class="ch__row" aria-labelledby="dialogue-international-education-funders">
+          <span class="ch__rule" aria-hidden="true"></span>
+          <h3 class="ch__heading" id="dialogue-international-education-funders">International Education Funders Group</h3>
+          <div class="ch__body">
+            <p>QRF delivered the opening remarks at the 2026 Annual Members Meeting of the International Education Funders Group (IEFG), a global network of philanthropic organizations working to strengthen education worldwide. Originally planned for Jordan and relocated to London due to the escalating regional crisis, the meeting explored the role philanthropy should play in shaping education’s future. QRF called on funders to protect foundational learning, support education in conflict and displacement, and use both their resources and their voice to advance resilient and equitable education systems.</p>
+          </div>
+        </article>
+      </div>
+      <!-- Owner's artwork (images/ceo-2.svg, 1452×467, with embedded photos; 5.5 MB, so never linked). Web copies:
+           global-dialogue-art-960/1920/3840.webp, rendered from the SVG (transparent). Full width at its own
+           proportions at the bottom of the section, as the Our approach artwork. Never fade or crop it. -->
+      <img class="ch__art" src="images/global-dialogue-art-1920.webp"
+           srcset="images/global-dialogue-art-960.webp 960w, images/global-dialogue-art-1920.webp 1920w, images/global-dialogue-art-3840.webp 3840w"
+           sizes="100vw" width="1920" height="616" loading="lazy" decoding="async"
+           alt="QRF CEO Bassem Saad speaking, wearing a headset microphone and holding a pen">
+    </section>
+
+    <section class="ch ch--haze ch--turn" id="edraak" aria-labelledby="edraak-title">
+      <div class="ch__inner">
+        <header class="ch__head">
+          <h2 class="ch__title" id="edraak-title"><span class="ch__title-1">Edraak</span></h2>
+          <img class="ch__logo" src="images/logo-edraak.png" alt="" width="1362" height="861" loading="lazy" decoding="async">
+        </header>
+        <div class="ch__lead ch__lead--intro">
+          <p>Founded in 2014 by Her Majesty Queen Rania Al Abdullah, Edraak was built on the belief that education is a right for all, not a privilege for a few. Since then, it has worked to break social and economic barriers by making high-quality learning accessible in Arabic.</p>
+          <p>Today, Edraak serves more than 11 million learners and offers over 400 high-quality courses in Arabic, while empowering Arab experts to contribute to and enrich digital educational content and advancing innovation in learning design across the region.</p>
+        </div>
+
+        <article class="ch__row" aria-labelledby="edraak-highlights">
+          <span class="ch__rule" aria-hidden="true"></span>
+          <h3 class="ch__heading" id="edraak-highlights">2026 highlights</h3>
+          <div class="ch__body">
+            <ul class="ch__pair">
+              <li class="ch__pair-item">
+                <span class="ch__pair-bar" aria-hidden="true"></span>
+                <h4 class="ch__pair-title">Faculty development &amp; teaching excellence at UKH in Erbil, Iraq</h4>
+                <p>In partnership with the University of Kurdistan Hewlêr, Edraak trained 100 faculty members across Social Sciences, Management, and Engineering in contemporary pedagogy and AI integration, enhancing curriculum design and graduate readiness for labor market requirements.</p>
+              </li>
+              <li class="ch__pair-item">
+                <span class="ch__pair-bar" aria-hidden="true"></span>
+                <h4 class="ch__pair-title">Empowering youth with technical skills and opening new career pathways</h4>
+                <p>In partnership with the Abdul Aziz Al Ghurair Refugee Education Fund and Global Shift, the program equips 450 Jordanian and Syrian youth with high-demand digital skills through online learning, live instruction, and hands-on training in Full Stack Development, UI/UX Design, and Game Development, enhancing employability in the tech sector and supporting graduates’ transition into digital economy careers.</p>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="ch__row" aria-labelledby="edraak-invest">
+          <span class="ch__rule" aria-hidden="true"></span>
+          <h3 class="ch__heading" id="edraak-invest">Investment essentials microlearning series</h3>
+          <div class="ch__body">
+            <p>Building on the 2025 Financial Skills Specialization, a new learning series was launched in partnership with Capital Bank to expand learners’ financial knowledge, from everyday money management to core investment fundamentals.</p>
+            <p>Through accessible, practical microlearning, participants gained a solid grasp of investment principles, enabling them to make well-informed financial choices and build habits for long-term financial resilience.</p>
+          </div>
+        </article>
+        <article class="ch__row" aria-labelledby="edraak-numbers">
+          <span class="ch__rule" aria-hidden="true"></span>
+          <h3 class="ch__heading" id="edraak-numbers">Edraak impact in numbers</h3>
+          <div class="ch__body">
+            <ul class="ch__stats ch__stats--first">
+              <li class="ch__stat"><span class="ch__stat-num"><span class="countup" data-value="11" data-suffix="M+"><bdi>11M+</bdi></span></span> <span class="ch__stat-label">lifelong learners across the Arab world</span></li>
+              <li class="ch__stat"><span class="ch__stat-num"><span class="countup" data-value="33" data-suffix="M+"><bdi>33M+</bdi></span></span> <span class="ch__stat-label">course enrollments</span></li>
+              <li class="ch__stat"><span class="ch__stat-num"><span class="countup" data-value="400" data-suffix="+"><bdi>400+</bdi></span></span> <span class="ch__stat-label">high-quality courses</span></li>
+              <li class="ch__stat"><span class="ch__stat-num"><span class="countup" data-value="20" data-suffix="M+"><bdi>20M+</bdi></span></span> <span class="ch__stat-label">certificates earned</span></li>
+            </ul>
+            <figure class="ch__split">
+              <div class="ch__split-bar" aria-hidden="true">
+                <span class="ch__split-part ch__split-part--a" style="--share: .526"></span>
+                <span class="ch__split-part ch__split-part--b" style="--share: .474"></span>
+              </div>
+              <figcaption class="ch__split-legend">
+                <span class="ch__split-item ch__split-item--a"><span class="ch__stat-num"><span class="countup" data-value="52.6" data-decimals="1" data-suffix="%"><bdi>52.6%</bdi></span></span> <span class="ch__stat-label">female learners</span></span>
+                <span class="ch__split-item ch__split-item--b"><span class="ch__stat-num"><span class="countup" data-value="47.4" data-decimals="1" data-suffix="%"><bdi>47.4%</bdi></span></span> <span class="ch__stat-label">male learners</span></span>
+              </figcaption>
+            </figure>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== PARTNERS AND AFFILIATES (screen 7) ===================== -->
+    <!-- Brief: "Implement Partners & Affiliates – Static Logo Grid". Copy: the owner's brief, verbatim (the content
+         file stops before this page). Part one: a static 4-column logo grid (2 on tablets and phones), no borders. Part two: the partners
+         directory (intro, then transformational partners left and strategic partners right).
+         LOGOS: the owner's 380x240 tiles (transparent, padding and optical balance already built in) in images/,
+         shown at full cell width (380px at 1920). Affiliates relinked 2026-12-16 to the owner's new 3x files
+         (logo-*.png, 1140x720; RHAS is 1500x1365, kept in the tile shape by CSS). CMJ: logo-CMJ.png (1300x821). -->
+    <!-- Partners and affiliates: the shared chapter system (.ch), like Research / Global dialogue / Edraak (owner,
+         2026-12-17): intro in the Our approach style, then two heading | text rows. Copy unchanged (owner's brief). -->
+    <section class="ch ch--partners ch--turn" id="partners-and-affiliates" aria-labelledby="partners-title">
+      <div class="ch__inner">
+        <h2 class="ch__title" id="partners-title" aria-label="Partners and Affiliates">
+          <span class="ch__title-1">Partners and</span>
+          <span>affiliates</span>
+        </h2>
+        <p class="ch__lead ch__lead--intro">Established through the vision and leadership of Her Majesty Queen Rania Al Abdullah, our affiliate organizations work collaboratively across education, social development, and community empowerment. Together, we combine our strengths to advance equity, unlock opportunity, and enable children, youth, and women across Jordan to fulfill their potential.</p>
+
+        <article class="ch__row" aria-labelledby="affiliates-title">
+          <span class="ch__rule" aria-hidden="true"></span>
+          <h3 class="ch__heading" id="affiliates-title">Our affiliates</h3>
+          <div class="ch__body">
+            <ul class="partners__grid" aria-labelledby="affiliates-title">
+              <li class="partners__cell"><img class="partners__logo" src="images/logo-jordan-river-foundation.png" alt="Jordan River Foundation" width="380" height="240" loading="lazy" decoding="async"></li>
+              <li class="partners__cell"><img class="partners__logo" src="images/logo-queen-rania-teacher-academy.png" alt="Queen Rania Teacher Academy" width="380" height="240" loading="lazy" decoding="async"></li>
+              <li class="partners__cell"><img class="partners__logo" src="images/logo-alaman.png" alt="Al-Aman" width="380" height="240" loading="lazy" decoding="async"></li>
+              <li class="partners__cell"><img class="partners__logo" src="images/logo-edraak.png" alt="Edraak" width="380" height="240" loading="lazy" decoding="async"></li>
+              <li class="partners__cell"><img class="partners__logo" src="images/logo-queen-rania-award.png" alt="Queen Rania Award" width="380" height="240" loading="lazy" decoding="async"></li>
+              <li class="partners__cell"><img class="partners__logo" src="images/logo-madrasti.png" alt="Madrasati" width="380" height="240" loading="lazy" decoding="async"></li>
+              <li class="partners__cell"><img class="partners__logo" src="images/logo-CMJ.png" alt="The Children's Museum" width="380" height="240" loading="lazy" decoding="async"></li>
+              <li class="partners__cell"><img class="partners__logo" src="images/logo-RHAS.png" alt="Royal Health Awareness Society" width="380" height="240" loading="lazy" decoding="async"></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="ch__row" aria-labelledby="supporters-title">
+          <span class="ch__rule" aria-hidden="true"></span>
+          <h3 class="ch__heading" id="supporters-title">Our partners and supporters</h3>
+          <div class="ch__body">
+            <p>Delivering sustainable impact requires strong, long-term collaboration. We extend our sincere gratitude to our transformational and strategic partners, whose investment, shared evidence, and enduring commitment enable us to test new ideas, scale proven programs, and drive meaningful change.</p>
+            <div class="partners__group partners__group--transformational">
+              <h4 class="partners__group-title" id="partners-transformational">Transformational partners and supporters</h4>
+              <ul class="partners__list" aria-labelledby="partners-transformational">
+                <li>HH Sheikh Mohammed Bin Zayed Al Nahyan</li>
+                <li>Abu Dhabi Fund for Development</li>
+                <li>Arab Bank</li>
+                <li>Arab Potash Company</li>
+                <li>Google</li>
+                <li>Hikma</li>
+              </ul>
+            </div>
+            <div class="partners__group partners__group--strategic">
+              <h4 class="partners__group-title" id="partners-strategic">Strategic partners</h4>
+              <ul class="partners__list partners__list--long" aria-labelledby="partners-strategic">
+                <li>Abdulla Al Ghurair Foundation</li>
+                <li>Aqaba Container Terminal</li>
+                <li>Aqaba Development Corporation</li>
+                <li>Aqaba Digital Hub</li>
+                <li>Aqaba Special Economic Zone Authority</li>
+                <li>Bank Al Etihad</li>
+                <li>Bank of Jordan</li>
+                <li>Brookings Institution</li>
+                <li>Capital Bank</li>
+                <li>Crescent Petroleum</li>
+                <li>Darwazah Foundation</li>
+                <li>Education Endowment Foundation</li>
+                <li><span lang="de">Ein Herz für Kinder</span></li>
+                <li>Embassy of the Kingdom of Sweden</li>
+                <li>Embassy of the People's Republic of China</li>
+                <li>Foreign, Commonwealth &amp; Development Office</li>
+                <li>Genesis Analytics</li>
+                <li>German Development Agency</li>
+                <li>GSR Foundation</li>
+                <li>International Academy Amman</li>
+                <li>International Rescue Committee</li>
+                <li>Jordan Ahli Bank</li>
+                <li>Jordan Phosphate Mines Company</li>
+                <li>Kemapco</li>
+                <li>Prof. Mamoun Alhamadsheh &amp; Dr. Shuchi Gupta</li>
+                <li>Safwa Islamic Bank</li>
+                <li>The Levant Foundation</li>
+                <li>Van Leer Foundation</li>
+                <li>World Bank</li>
+                <li>World Innovation Summit for Education</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== GLOBAL NETWORKS (screen 8) ===================== -->
+    <!-- Brief: "Implement Global Networks – Static Logo Grid" (same approach as the affiliates grid; it reuses the
+         partners__ classes). Copy: the owner's brief, verbatim. 3 columns x 2 rows on desktop, 2 columns at ≤880px.
+         LOGOS: the owner's tiles in images/: logo-een, logo-IEFG, logo-BEE, logo-ERICC, logo-EFN and logo-Brookings_NEST (relinked 2026-12-16). NEST_380x240.png
+         (the square Brookings logo) is unused: the brief names "Center for Universal Education | NEST". -->
+    <section class="ch ch--haze ch--partners ch--networks ch--turn" id="global-networks" aria-labelledby="networks-title">
+      <div class="ch__inner">
+        <h2 class="ch__title" id="networks-title" aria-label="Global Networks"><span class="ch__title-1">Global</span><span>networks</span></h2>
+        <p class="ch__lead ch__lead--intro">Through international networks, QRF exchanges knowledge, contributes evidence from Jordan and builds relationships that strengthen work across the region.</p>
+        <div class="ch__row">
+          <span class="ch__rule" aria-hidden="true"></span>
+          <div class="ch__body">
+            <ul class="partners__grid" aria-label="Global networks">
+              <li class="partners__cell"><img class="partners__logo" src="images/logo-een.png" alt="Evidence for Education Network" width="380" height="240" loading="lazy" decoding="async"></li>
+              <li class="partners__cell"><img class="partners__logo" src="images/logo-IEFG.png" alt="International Education Funders Group (IEFG)" width="380" height="240" loading="lazy" decoding="async"></li>
+              <li class="partners__cell"><img class="partners__logo" src="images/logo-BEE.png" alt="Building Evidence in Education" width="380" height="240" loading="lazy" decoding="async"></li>
+              <li class="partners__cell"><img class="partners__logo" src="images/logo-ERICC.png" alt="ERICC – Education Research in Conflict and Protracted Crisis" width="380" height="240" loading="lazy" decoding="async"></li>
+              <li class="partners__cell"><img class="partners__logo" src="images/logo-EFN.png" alt="Education Finance Network" width="380" height="240" loading="lazy" decoding="async"></li>
+              <li class="partners__cell"><img class="partners__logo" src="images/logo-Brookings_NEST.png" alt="Center for Universal Education | NEST" width="380" height="240" loading="lazy" decoding="async"></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== LOOKING AHEAD (after Global networks, before the footer) ===================== -->
+    <!-- Copy: v2 "## Looking Ahead", verbatim. Follows the previous chapters (owner, 2026-12-17): the opening sentence
+         as the intro; v2 has no subheadings, so one row with no heading: the three plans (Iqrali, READ, QRF) stacked
+         under short green bars, then the closing sentence. v2's "Thank You" is the contact block, already in the footer. -->
+    <section class="ch ch--cream ch--closing" id="looking-ahead" aria-labelledby="ahead-title">
+      <div class="ch__inner">
+        <h2 class="ch__title" id="ahead-title" aria-label="Looking Ahead">
+          <span class="ch__title-1">Looking</span>
+          <span>ahead</span>
+        </h2>
+        <p class="ch__lead ch__lead--intro">The achievements of 2026 have laid a strong foundation for the next stage of our journey.</p>
+        <div class="ch__row">
+          <span class="ch__rule" aria-hidden="true"></span>
+          <div class="ch__body">
+            <ul class="ch__pair">
+              <li class="ch__pair-item">
+                <span class="ch__pair-bar" aria-hidden="true"></span>
+                <p>In 2027, Iqrali will expand toward national scale, building on lessons learned from implementation in Aqaba, healthcare centers, and community-based organizations.</p>
+              </li>
+              <li class="ch__pair-item">
+                <span class="ch__pair-bar" aria-hidden="true"></span>
+                <p>READ will focus on long-term sustainability by evaluating how reading habits endure beyond direct intervention. A new behavioral science pilot with participating schools will test strategies to help educators maintain reading routines, track student engagement, and address drops in participation early.</p>
+              </li>
+              <li class="ch__pair-item">
+                <span class="ch__pair-bar" aria-hidden="true"></span>
+                <p>QRF will continue collaborating with partners to translate research findings into informed decisions, practical toolkits, and scalable interventions. Ultimately, evidence generation and behavioral science are most impactful when embedded as lasting institutional capabilities across public systems.</p>
+              </li>
+            </ul>
+            <p>Guided by this commitment, QRF remains dedicated to fostering literacy-rich environments for children across homes, classrooms, and communities.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <!-- Rebuilt from the 2025 site's footer (impact-report.qrf.org): charcoal band, title left, white logo right,
+       a light-grey rule and a centred copyright line. Owner's changes: the cover's title ("Impact / Report / 2026")
+       replaces "2025 Report / Impact / Queen Rania Foundation", and the copyright year is 2026. -->
+  <footer class="site-footer">
+    <div class="site-footer__top">
+      <!-- As the 2025 site's footer (owner, 2026-12-17): the title "Impact / Report / 2026" on the left;
+           the logo on the right with the social links (owner's icons and URLs) under it. -->
+      <div class="site-footer__brand">
+        <p class="site-footer__title">
+          <span>Impact</span>
+          <span>Report</span>
+          <span>2026</span>
+        </p>
+      </div>
+      <div class="site-footer__info">
+        <a class="site-footer__logo" href="#top" aria-label="Queen Rania Foundation, back to top">
+          <img src="images/logo-qrf-white.svg" alt="" width="287" height="60">
+        </a>
+        <ul class="site-footer__social" aria-label="Follow the Queen Rania Foundation">
+          <li><a class="site-footer__social-link" href="https://www.youtube.com/@QueenRaniaFoundation" target="_blank" rel="noopener" aria-label="Queen Rania Foundation on YouTube (opens in a new tab)"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true" focusable="false"><rect x="0.5" y="0.5" width="31" height="31" rx="15.5" stroke="currentColor"/><path d="M23.8406 12.8C23.8406 12.8 23.6844 11.6968 23.2031 11.2125C22.5938 10.575 21.9125 10.5718 21.6 10.5343C19.3625 10.3718 16.0031 10.3718 16.0031 10.3718H15.9969C15.9969 10.3718 12.6375 10.3718 10.4 10.5343C10.0875 10.5718 9.40625 10.575 8.79688 11.2125C8.31563 11.6968 8.1625 12.8 8.1625 12.8C8.1625 12.8 8 14.0968 8 15.3906V16.6031C8 17.8968 8.15937 19.1937 8.15937 19.1937C8.15937 19.1937 8.31562 20.2968 8.79375 20.7812C9.40313 21.4187 10.2031 21.3968 10.5594 21.4656C11.8406 21.5875 16 21.625 16 21.625C16 21.625 19.3625 21.6187 21.6 21.4593C21.9125 21.4218 22.5938 21.4187 23.2031 20.7812C23.6844 20.2968 23.8406 19.1937 23.8406 19.1937C23.8406 19.1937 24 17.9 24 16.6031V15.3906C24 14.0968 23.8406 12.8 23.8406 12.8ZM14.3469 18.075V13.5781L18.6687 15.8343L14.3469 18.075Z" fill="currentColor"/></svg></a></li>
+          <li><a class="site-footer__social-link" href="https://twitter.com/qrfoundation" target="_blank" rel="noopener" aria-label="Queen Rania Foundation on X (Twitter) (opens in a new tab)"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true" focusable="false"><rect x="0.5" y="0.5" width="31" height="31" rx="15.5" stroke="currentColor"/><path d="M7.49423 8L14.0944 16.8249L7.45264 24H8.94755L14.7626 17.718L19.4607 24H24.5476L17.576 14.6788L23.7582 8H22.2632L16.9081 13.7855L12.5811 8H7.49423ZM9.69257 9.10103H12.0295L22.349 22.899H20.0121L9.69257 9.10103Z" fill="currentColor"/></svg></a></li>
+          <li><a class="site-footer__social-link" href="https://jo.linkedin.com/company/qrfoundation" target="_blank" rel="noopener" aria-label="Queen Rania Foundation on LinkedIn (opens in a new tab)"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true" focusable="false"><rect x="0.5" y="0.5" width="31" height="31" rx="15.5" stroke="currentColor"/><g clip-path="url(#li-clip)"><path d="M22.8156 8H9.18125C8.52812 8 8 8.51563 8 9.15313V22.8438C8 23.4813 8.52812 24 9.18125 24H22.8156C23.4688 24 24 23.4813 24 22.8469V9.15313C24 8.51563 23.4688 8 22.8156 8ZM12.7469 21.6344H10.3719V13.9969H12.7469V21.6344ZM11.5594 12.9563C10.7969 12.9563 10.1813 12.3406 10.1813 11.5812C10.1813 10.8219 10.7969 10.2062 11.5594 10.2062C12.3188 10.2062 12.9344 10.8219 12.9344 11.5812C12.9344 12.3375 12.3188 12.9563 11.5594 12.9563ZM21.6344 21.6344H19.2625V17.9219C19.2625 17.0375 19.2469 15.8969 18.0281 15.8969C16.7937 15.8969 16.6062 16.8625 16.6062 17.8594V21.6344H14.2375V13.9969H16.5125V15.0406H16.5437C16.8594 14.4406 17.6344 13.8063 18.7875 13.8063C21.1906 13.8063 21.6344 15.3875 21.6344 17.4438V21.6344V21.6344Z" fill="currentColor"/></g><defs><clipPath id="li-clip"><rect width="16" height="16" fill="#fff" transform="translate(8 8)"/></clipPath></defs></svg></a></li>
+          <li><a class="site-footer__social-link" href="https://www.instagram.com/qrfoundation/" target="_blank" rel="noopener" aria-label="Queen Rania Foundation on Instagram (opens in a new tab)"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true" focusable="false"><rect x="0.5" y="0.5" width="31" height="31" rx="15.5" stroke="currentColor"/><path d="M20.5 12.75C21.1904 12.75 21.75 12.1904 21.75 11.5C21.75 10.8096 21.1904 10.25 20.5 10.25C19.8096 10.25 19.25 10.8096 19.25 11.5C19.25 12.1904 19.8096 12.75 20.5 12.75Z" fill="currentColor"/><path d="M16 12C15.2089 12 14.4355 12.2346 13.7777 12.6741C13.1199 13.1136 12.6072 13.7384 12.3045 14.4693C12.0017 15.2002 11.9225 16.0044 12.0769 16.7804C12.2312 17.5563 12.6122 18.269 13.1716 18.8284C13.731 19.3878 14.4437 19.7688 15.2196 19.9231C15.9956 20.0775 16.7998 19.9983 17.5307 19.6955C18.2616 19.3928 18.8864 18.8801 19.3259 18.2223C19.7654 17.5645 20 16.7911 20 16C20 14.9391 19.5786 13.9217 18.8284 13.1716C18.0783 12.4214 17.0609 12 16 12ZM16 18C15.6044 18 15.2178 17.8827 14.8889 17.6629C14.56 17.4432 14.3036 17.1308 14.1522 16.7654C14.0009 16.3999 13.9613 15.9978 14.0384 15.6098C14.1156 15.2219 14.3061 14.8655 14.5858 14.5858C14.8655 14.3061 15.2219 14.1156 15.6098 14.0384C15.9978 13.9613 16.3999 14.0009 16.7654 14.1522C17.1308 14.3036 17.4432 14.56 17.6629 14.8889C17.8827 15.2178 18 15.6044 18 16C18 16.5304 17.7893 17.0391 17.4142 17.4142C17.0391 17.7893 16.5304 18 16 18Z" fill="currentColor"/><path d="M11 8H21C22.6569 8 24 9.34315 24 11V21C24 22.6569 22.6569 24 21 24H11C9.34315 24 8 22.6569 8 21V11C8 9.34315 9.34315 8 11 8Z" stroke-width="2" stroke-miterlimit="10" stroke="currentColor"/></svg></a></li>
+          <li><a class="site-footer__social-link" href="https://www.facebook.com/QRFoundation/" target="_blank" rel="noopener" aria-label="Queen Rania Foundation on Facebook (opens in a new tab)"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true" focusable="false"><rect x="0.5" y="0.5" width="31" height="31" rx="15.5" stroke="currentColor"/><path d="M16.9124 11.3114L16.9621 14.2449L19.5774 14.2051C19.7663 14.2051 19.9055 14.3741 19.8757 14.5531L19.5276 16.4525C19.4978 16.5917 19.3785 16.6911 19.2393 16.7011L17.0019 16.7408L17.1212 23.9503L14.138 24L14.0186 16.7906L12.3281 16.8204C12.1591 16.8204 12.0298 16.6911 12.0298 16.5221L12 14.6327C12 14.4636 12.1293 14.3344 12.2983 14.3344L13.9888 14.3045L13.9391 11.0727C13.9092 9.422 15.2219 8.06961 16.8726 8.03978L19.5575 8C19.7265 8 19.8558 8.12928 19.8558 8.29832L19.8956 10.6849C19.8956 10.854 19.7663 10.9832 19.5972 10.9832L17.2107 11.023C17.0416 11.0131 16.9124 11.1523 16.9124 11.3114Z" fill="currentColor"/></svg></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <div class="site-footer__legal">
+        <p class="site-footer__copyright">All Rights Reserved to QUEEN RANIA FOUNDATION FOR EDUCATION AND DEVELOPMENT. ©2026</p>
+        <a class="site-footer__link" href="privacy-policy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top (owner, 2026-12-16): floating button, bottom inline-end corner. Appears once the reader has
+       scrolled past the first screen (main.js toggles .is-visible); without JS it is always shown. -->
+  <a class="to-top" href="#top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </a>
+
+</body>
+</html>
