@@ -4,7 +4,7 @@
 
 .skip-link {
   position: absolute; inset-inline-start: var(--space-4); top: -100px;
-  background: var(--brand-charcoal); color: #fff;
+  background: var(--brand-charcoal); color: var(--color-white);
   padding: var(--space-2) var(--space-4); border-radius: var(--radius-sm); z-index: 100;
 }
 .skip-link:focus { top: var(--space-4); }
@@ -65,43 +65,19 @@
 /* Visually hidden, still read by screen readers. */
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
-/* Language menu (owner's reference image, 2026-12-17; replaces the EN / ع pair). A <details> dropdown:
-   the toggle shows the current language and a chevron; the panel (white card, soft shadow) lists العربية and
-   English, the current one in QRF green on a light green tint. Every row and the toggle are 48px tall. */
-.lang-menu { position: relative; }
-.lang-menu__toggle {
-  display: flex; align-items: center; gap: var(--space-1); height: 48px; padding-inline: var(--space-3);
-  color: var(--brand-ink); font-size: var(--fs-body); line-height: 1; text-transform: uppercase;
-  list-style: none; cursor: pointer; user-select: none; border-radius: var(--radius-sm);
-  transition: color .2s ease, background-color .2s ease;
+/* Language switch (owner, 2026-12-22; replaces the flag dropdown): plain "EN | ع". The current language is QRF green
+   and bold (not a link); the other is a link in ink that turns green on hover. Each label is a 48px-tall target. */
+.lang-switch { display: flex; align-items: center; direction: ltr; }   /* always reads EN | ع, also on the Arabic pages */
+.lang-switch__item {
+  display: inline-flex; align-items: center; justify-content: center; min-width: 48px; height: 48px; padding-inline: var(--space-3);
+  color: var(--brand-ink); font-size: var(--fs-body); font-weight: var(--fw-bold); line-height: 1; text-decoration: none;
+  border-radius: var(--radius-sm); transition: color .15s ease, background-color .15s ease;
 }
-.lang-menu__toggle::-webkit-details-marker { display: none; }
-.lang-menu__toggle:hover, .lang-menu[open] .lang-menu__toggle { color: var(--brand-green); background: color-mix(in srgb, var(--brand-green) 8%, #fff); }
-.lang-menu__chevron {
-  width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
-  transition: transform .2s cubic-bezier(.16, 1, .3, 1);
-}
-.lang-menu[open] .lang-menu__chevron { transform: rotate(180deg); }
-.lang-menu__list {
-  position: absolute; inset-block-start: calc(100% + var(--space-2)); inset-inline-end: 0; z-index: 60;
-  display: grid; gap: var(--space-1); min-width: 220px; margin: 0; padding: var(--space-3); list-style: none;
-  background: #fff; border-radius: var(--radius-md); box-shadow: var(--shadow-md);
-}
-.lang-menu[open] .lang-menu__list { animation: lang-menu-in .18s cubic-bezier(.16, 1, .3, 1); }
-@keyframes lang-menu-in { from { opacity: 0; transform: translateY(-6px); } }
-.lang-menu__flag { width: 28px; height: 28px; flex: none; border-radius: 50%; box-shadow: 0 0 0 1px var(--color-divider); }   /* round flag icons; the ring keeps white parts visible on white */
-.lang-menu__item {
-  display: flex; align-items: center; gap: var(--space-3); min-height: 48px; padding-inline: var(--space-4);
-  color: var(--brand-ink); font-size: var(--fs-body); font-weight: var(--fw-bold); line-height: 1.2;
-  text-decoration: none; border-radius: var(--radius-sm); transition: background-color .15s ease, color .15s ease;
-}
-a.lang-menu__item:hover { color: var(--brand-green); background: color-mix(in srgb, var(--brand-ink) 5%, #fff); }
-a.lang-menu__item:active { opacity: .6; }
-.lang-menu__item[aria-current] { cursor: default; color: var(--brand-green); background: color-mix(in srgb, var(--brand-green) 8%, #fff); }
-@media (prefers-reduced-motion: reduce) {
-  .lang-menu[open] .lang-menu__list { animation: none; }
-  .lang-menu__chevron { transition: none; }
-}
+.lang-switch__item[lang="ar"] { font-size: 1.25em; }   /* Dubai's ع looks small next to Poppins' EN at the same size */
+.lang-switch__sep { width: 1px; height: 20px; background: var(--color-divider); }   /* the "|" between the two labels */
+.lang-switch__item[aria-current] { color: var(--brand-green); cursor: default; }
+a.lang-switch__item:hover { color: var(--brand-green); background: color-mix(in srgb, var(--brand-green) 8%, var(--color-white)); }
+a.lang-switch__item:active { opacity: .6; }
 
 /* Download button: icon + label; ≤880px icon only (see Responsive). */
 .btn__icon { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 2;   /* the owner's ic-download.svg (2px, 2026-12-17) */ stroke-linecap: round; stroke-linejoin: round; }
@@ -275,9 +251,9 @@ a.lang-menu__item:active { opacity: .6; }
   aspect-ratio: 1308 / 1080;
 }
 .ceo__art-back, .ceo__art-front { position: absolute; inset: 0; width: 100%; height: 100%; }
-/* Photo placed exactly as in the design file (x 1066, y 131, 864 wide, inside the 612–1920 strip) */
-.ceo__photo { position: absolute; left: 34.72%; top: 12.17%; width: 66.02%; }
-.ceo__photo img { width: 100%; height: auto; }
+/* Round headshot (owner, 2026-12-22), centred at x 1553 / y 584 of the 612–1920 strip, 310 units wide (20% larger, 2026-12-22): it sits on the
+   teal wave just right of its peak, behind the white wave. left/top/width are % of the artwork box (1308 × 1080 units). */
+.ceo__photo { position: absolute; left: 60.1%; top: 39.7%; width: 23.7%; height: auto; border-radius: 50%; }
 
 .ceo__inner {
   position: relative;            /* no z-index: the heading must stack above the artwork, the letter below it */
@@ -372,6 +348,10 @@ a.lang-menu__item:active { opacity: .6; }
   display: flex; flex-wrap: wrap;
   gap: var(--space-6) var(--space-16);
 }
+/* READ has four figures: two rows of two on every screen (owner, 2026-12-22), so the last figure sits on a second line and the
+   block stays narrow enough for small screens. Desktop gets a little more air between the rows for "Approximately", which hangs in it. */
+.glance__scene--read .glance__figures { display: grid; grid-template-columns: repeat(2, minmax(0, max-content)); }
+@media (min-width: 881px) { .glance__scene--read .glance__figures { row-gap: var(--space-8); } }
 /* STATISTICS, one style for the whole page (owner, 2026-12-16; colours 2026-12-17): every number --color-stat
    (coral), every label --color-stat-label (ink), whatever the section, both Poppins Bold Italic uppercase, sizes from the --fs-stat tokens; numbers in <bdi>, thousands
    with commas, words as in v2 ("11 million+", "Approximately"). Used by "At a glance", "Starting early – Iqrali", "Parent Education Program", "READ" and the shared chapters (.ch). */
@@ -918,7 +898,7 @@ a.lang-menu__item:active { opacity: .6; }
   margin-block-start: var(--space-8); margin-inline-start: calc(-1.25 * var(--space-1));   /* first dot on the text edge */
 }
 .voice__step {                                    /* 24px tall hit area (WCAG 2.5.8); the visible mark is ::after */
-  display: grid; place-items: center; height: var(--space-6); padding: 0 calc(1.25 * var(--space-1));   /* 10px between marks (owner: half of the old 20px) */
+  display: grid; place-items: center; height: var(--space-6); min-width: var(--space-6); padding: 0 calc(1.25 * var(--space-1));   /* 24x24 hit area (WCAG 2.5.8); marks are 12px apart (was 10: 24px is the floor) */
   border: 0; background: none; cursor: pointer; border-radius: var(--radius-pill);
 }
 .voice__step span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -1093,7 +1073,7 @@ a.lang-menu__item:active { opacity: .6; }
   display: flex; align-items: flex-start; justify-content: space-between; gap: var(--space-12);
 }
 .site-footer__title {
-  color: #fff; text-transform: uppercase; font-style: italic; font-weight: var(--fw-bold);
+  color: var(--color-white); text-transform: uppercase; font-style: italic; font-weight: var(--fw-bold);
   font-size: var(--fs-h2); line-height: .92; letter-spacing: -.01em;
 }
 .site-footer__title span { display: block; }
@@ -1108,7 +1088,7 @@ a.lang-menu__item:active { opacity: .6; }
   display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%;
   color: var(--brand-gray); transition: color .15s ease;
 }
-.site-footer__social-link:hover { color: #fff; }
+.site-footer__social-link:hover { color: var(--color-white); }
 .site-footer__social-link svg { width: 32px; height: 32px; }
 .site-footer__logo { flex: none; border-radius: var(--radius-sm); }
 .site-footer__logo img { display: block; width: 230px; height: auto; }
@@ -1124,7 +1104,7 @@ a.lang-menu__item:active { opacity: .6; }
   color: inherit; text-decoration: underline; text-underline-offset: 3px;
   text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); transition: text-decoration-color .15s ease, color .15s ease;
 }
-.site-footer__link:hover { color: #fff; text-decoration-color: currentColor; }
+.site-footer__link:hover { color: var(--color-white); text-decoration-color: currentColor; }
 
 /* ---------- Privacy Policy page (privacy-policy.html, owner 2026-12-17: its own page, not a pop-up) ----------
    The shared chapter shell (.ch, .ch__inner, .ch__title) on white; the policy text in one reading column. */
@@ -1139,14 +1119,14 @@ a.lang-menu__item:active { opacity: .6; }
 [dir="rtl"] .legal__back svg { scale: -1 1; }
 @media (prefers-reduced-motion: reduce) { .legal__back svg { transition: none; } }
 .legal__body { max-width: 65ch; font-size: var(--fs-body); line-height: 1.6; color: var(--brand-charcoal); }
-.legal__body h3 {
+.legal__body h2 {
   margin-block: var(--space-16) var(--space-4); color: var(--info-pink);
   font-size: var(--fs-h4); line-height: 1.2; font-weight: var(--fw-bold); font-style: italic; text-transform: uppercase;
 }
-.legal__body h4 { margin-block: var(--space-6) var(--space-2); font-size: var(--fs-body); font-weight: var(--fw-bold); color: var(--color-heading-2); }
-.legal__body h3 + h4 { margin-block-start: var(--space-3); }
+.legal__body h3 { margin-block: var(--space-6) var(--space-2); font-size: var(--fs-body); font-weight: var(--fw-bold); color: var(--color-heading-2); }
+.legal__body h2 + h3 { margin-block-start: var(--space-3); }
 .legal__body p + p, .legal__body ul + p, .legal__body p + ul, .legal__body ul + ul { margin-block-start: var(--space-4); }
-.legal__body h4 + p, .legal__body h4 + ul { margin-block-start: 0; }
+.legal__body h3 + p, .legal__body h3 + ul { margin-block-start: 0; }
 .legal__body ul { padding-inline-start: 1.2em; list-style: disc; }
 .legal__body li + li { margin-block-start: var(--space-2); }
 .legal__body a { color: var(--brand-green); text-decoration: underline; text-underline-offset: 3px; }
@@ -1325,8 +1305,8 @@ a.lang-menu__item:active { opacity: .6; }
   .iqrali__bar-track { forced-color-adjust: none; background: Canvas; outline: 1px solid CanvasText; }
   .ch__split-part--b { background: GrayText; }
   .approach__rule, .bridge__rule, .iqrali__rule, .read__rule, .ch__rule { forced-color-adjust: none; background: GrayText; }
-  .lang-menu__item[aria-current] { color: Highlight; }
-  .lang-menu__list { border: 1px solid CanvasText; }
+  .lang-switch__item[aria-current] { color: Highlight; }
+  .lang-switch__sep { forced-color-adjust: none; background: GrayText; }
   .to-top, .btn { border: 2px solid ButtonText; }
 }
 
@@ -1354,7 +1334,7 @@ a.lang-menu__item:active { opacity: .6; }
   max-width: 1680px; margin-inline: auto; padding: var(--space-30) var(--space-20) 0;
 }
 .chapter__title {
-  margin: 0; color: #fff; font-size: var(--fs-chapter); line-height: .92;
+  margin: 0; color: var(--color-white); font-size: var(--fs-chapter); line-height: .92;
   font-weight: var(--fw-bold); font-style: italic; text-transform: uppercase;
 }
 .chapter__title > span { display: block; }
@@ -1362,10 +1342,34 @@ a.lang-menu__item:active { opacity: .6; }
 .chapter__dots, .chapter__front { position: absolute; inset: 0; width: 100%; height: 100%; }
 .chapter__dots { object-fit: cover; object-position: 50% 100%; }   /* matches the front SVG's xMidYMax slice */
 .chapter__wave { fill: var(--info-teal); }
-.chapter__wave-front { fill: #fff; }
+.chapter__wave-front { fill: var(--color-white); }
 @media (max-width: 880px) {
   .chapter__inner { padding: var(--space-20) var(--space-6) 0; }
   /* Phones: the art is a band at the bottom at the artwork's own proportions, wider than the screen and anchored
      right (as the cover art), so the wave and the dots keep a useful size. */
   .chapter__art { inset: auto 0 0 auto; width: 180%; aspect-ratio: 1920 / 1080; }
 }
+
+/* ---------- Arabic pages (ar/, owner 2026-12-22) ----------
+   Arabic has no italic and no capitals: slanting joined letters breaks them, so every italic / uppercase / tracked style is reset. */
+html[lang="ar"] *, html[lang="ar"] *::before, html[lang="ar"] *::after { text-transform: none; letter-spacing: 0; }   /* italic is kept (owner, 2026-12-22): Dubai has no italic face, so the browser slants it to match the English */
+html[lang="ar"] :is(.ch__title, .site-footer__title, .hero__title, .ceo__title, .glance__title, .approach__title, .bridge__title, .iqrali__title, .parent__title, .read__title, .evidence__title, .evidence__heading, .chapter__title) { line-height: 1.2; }
+/* One font switch: every rule that says var(--font-en) now resolves to Dubai on the Arabic pages; English snippets inside keep Poppins. */
+html[lang="ar"] { --font-en: var(--font-ar); }
+html[lang="ar"] [lang="en"] { font-family: 'Poppins', system-ui, sans-serif; }
+/* Mirrored artwork on the Arabic pages: the cover's boy moves to the left so he no longer sits under the title (now on the right),
+   and the title shade on the chapter dividers darkens the right side. `scale` (not `transform`) because GSAP animates these elements' y. */
+html[lang="ar"] .hero__lines, html[lang="ar"] .hero__art picture, html[lang="ar"] .chapter__shade { scale: -1 1; }
+/* CEO artwork mirrored (shapes flipped to sit on the left, as the English one sits on the right); the headshot is not flipped, only moved:
+   its English box is left 60.1% + width 23.7%, so the mirror is left 16.2%. */
+html[lang="ar"] :is(.ceo__art-back, .ceo__art-front) { scale: -1 1; }
+html[lang="ar"] .ceo__photo { left: 16.2%; }
+/* At a glance: the wave and the lines are flipped; the photos are flipped back inside the SVG (transform on each <image>), so they only change side. */
+html[lang="ar"] :is(.glance__art, .glance__lines) { scale: -1 1; }
+/* Our approach: the sand artwork is mirrored in Arabic. */
+html[lang="ar"] .approach__art { scale: -1 1; }
+/* Arabic title masks: the slanted letters overhang on the inline-start side too, and Arabic dots/tails need room above and below. */
+html[lang="ar"] :is(h1, h2) div[style*="overflow: clip"] { padding-inline: .3em; margin-inline: -.3em; padding-block: .25em; margin-block: -.25em; }
+/* "At a glance" numbers (Arabic): each number is a grid whose children are <bdi dir="ltr"> boxes; they stretched to the
+   label's width and their LTR direction put the digits at the left. Start-aligned items sit on the right edge in RTL. */
+html[lang="ar"] .glance__num > * { justify-self: start; }

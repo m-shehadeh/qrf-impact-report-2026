@@ -11,14 +11,6 @@
   }
 }
 
-// ---------- Language menu (<details>): close on a click outside it, and on Escape (focus back on the toggle) ----------
-document.querySelectorAll('.lang-menu').forEach((menu) => {
-  document.addEventListener('click', (e) => { if (menu.open && !menu.contains(e.target)) menu.open = false; });
-  menu.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); }
-  });
-});
-
 // ---------- Animation (GSAP) ----------
 // If GSAP didn't load (offline, blocked CDN), show everything as-is.
 if (typeof gsap === 'undefined' || typeof SplitText === 'undefined' || typeof ScrollTrigger === 'undefined' || typeof ScrollToPlugin === 'undefined') {
@@ -873,39 +865,42 @@ if (typeof gsap === 'undefined' || typeof SplitText === 'undefined' || typeof Sc
       // section is taller than the screen (phones), it pins when its bottom arrives, so the card is in view.
       // The pin is created once, in page order; a re-split (font load, resize) only rebuilds the timeline's tweens.
       const queen = document.querySelector('.queen');
-      gsap.fromTo('.queen__card', { autoAlpha: 0, y: 24 }, { autoAlpha: 1, y: 0, duration: 0.8, ease: 'power2.out',
-        scrollTrigger: { trigger: queen, start: 'top 55%', once: true } });
+      // The Arabic page has no Queen's message yet (no Arabic copy): everything about it is skipped then.
+      if (queen) {
+        gsap.fromTo('.queen__card', { autoAlpha: 0, y: 24 }, { autoAlpha: 1, y: 0, duration: 0.8, ease: 'power2.out',
+          scrollTrigger: { trigger: queen, start: 'top 55%', once: true } });
 
-      const queenTl = gsap.timeline({
-        scrollTrigger: {
-          trigger: queen,
-          start: () => (queen.offsetHeight > window.innerHeight + 1 ? 'bottom bottom' : 'top top'),
-          end: () => '+=' + Math.round(window.innerHeight * 2.3),   // 1.3 screens of reveal + 1 screen of page turn
-          pin: true,
-          scrub: 0.5,
-          invalidateOnRefresh: true,
-        },
-      });
-      const quoteSplit = SplitText.create('.queen__quote p', {
-        type: 'lines, words',
-        aria: 'none',        // words stay in the DOM in order, so screen readers still read the quote
-        autoSplit: true,
-        onSplit(self) {
-          const p = queenTl.scrollTrigger ? queenTl.scrollTrigger.progress : 0;
-          queenTl.clear();
-          const n = self.words.length;
-          const READ = 2;      // the words take 2 time units; each word brightens over 0.35
-          queenTl
-            .fromTo(self.words, { opacity: 0 }, { opacity: 1, duration: 0.35, ease: 'none', stagger: (READ - 0.35) / Math.max(n - 1, 1) }, 0)
-            .fromTo('.queen__name', { autoAlpha: 0, y: 8 }, { autoAlpha: 1, y: 0, duration: 0.3, ease: 'power2.out' }, READ + 0.05)
-            .to({}, { duration: 0.35 });          // short hold
-          // Page turn (owner, 2026-12-17): the last of the 2.3 screens, the section stays pinned while the CEO
-          // letter slides up over it (it starts one screen higher: negative margin, below). Nothing moves
-          // underneath: the photo and the shapes never move (owner's decision).
-          queenTl.to({}, { duration: queenTl.duration() / 1.3 });
-          queenTl.progress(p);
-        },
-      });
+        const queenTl = gsap.timeline({
+          scrollTrigger: {
+            trigger: queen,
+            start: () => (queen.offsetHeight > window.innerHeight + 1 ? 'bottom bottom' : 'top top'),
+            end: () => '+=' + Math.round(window.innerHeight * 2.3),   // 1.3 screens of reveal + 1 screen of page turn
+            pin: true,
+            scrub: 0.5,
+            invalidateOnRefresh: true,
+          },
+        });
+        const quoteSplit = SplitText.create('.queen__quote p', {
+          type: 'lines, words',
+          aria: 'none',        // words stay in the DOM in order, so screen readers still read the quote
+          autoSplit: true,
+          onSplit(self) {
+            const p = queenTl.scrollTrigger ? queenTl.scrollTrigger.progress : 0;
+            queenTl.clear();
+            const n = self.words.length;
+            const READ = 2;      // the words take 2 time units; each word brightens over 0.35
+            queenTl
+              .fromTo(self.words, { opacity: 0 }, { opacity: 1, duration: 0.35, ease: 'none', stagger: (READ - 0.35) / Math.max(n - 1, 1) }, 0)
+              .fromTo('.queen__name', { autoAlpha: 0, y: 8 }, { autoAlpha: 1, y: 0, duration: 0.3, ease: 'power2.out' }, READ + 0.05)
+              .to({}, { duration: 0.35 });          // short hold
+            // Page turn (owner, 2026-12-17): the last of the 2.3 screens, the section stays pinned while the CEO
+            // letter slides up over it (it starts one screen higher: negative margin, below). Nothing moves
+            // underneath: the photo and the shapes never move (owner's decision).
+            queenTl.to({}, { duration: queenTl.duration() / 1.3 });
+            queenTl.progress(p);
+          },
+        });
+      }
 
       // Queen's message -> CEO letter page turn (owner, 2026-12-17). Not a second pin on .queen (pinning the same
       // element twice made later triggers lose the reveal's 1.3-screen spacing): the reveal pin is one screen
@@ -914,7 +909,8 @@ if (typeof gsap === 'undefined' || typeof SplitText === 'undefined' || typeof Sc
       // Since 2026-12-17 the Education chapter divider sits between them: the divider takes this role (it starts one
       // screen higher); chapterDivider() then does the same for the CEO letter over the divider's own pin.
       const divider = document.querySelector('.chapter--education');
-      const ceoOverlap = () => gsap.set(divider || '.ceo', { marginTop: -window.innerHeight });
+      // (no Queen: the cover's own page turn lifts the divider, so it needs no negative margin)
+      const ceoOverlap = () => { if (queen) gsap.set(divider || '.ceo', { marginTop: -window.innerHeight }); };
       ScrollTrigger.addEventListener('refreshInit', ceoOverlap);
       ceoOverlap();
 

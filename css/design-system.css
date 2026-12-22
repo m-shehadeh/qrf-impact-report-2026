@@ -67,6 +67,7 @@
   --brand-gray:    #E1DFE4;
   --brand-charcoal:#3C3C3B;
   --brand-graphite:#343741;  /* every section title's second line (owner, 2026-12-16) */
+  --color-white:   #FFFFFF;  /* white text and fills (audit 2026-12-22: replaces raw #fff) */
   --brand-ink:     #231F20;  /* the cover title's "REPORT" and "2026" (owner, 2026-12-16): 16.1:1 on the cream */
 
   /* -- Secondary (INFOGRAPHICS ONLY / للشارتات فقط) -- */
@@ -261,7 +262,7 @@ a { color: inherit; text-decoration: none; }
 /* قسم بمسافات عمودية */
 .section { padding-block: var(--space-30); }
 .section--light { background: var(--bg-light); }
-.section--dark  { background: var(--bg-dark); color: #fff; }
+.section--dark  { background: var(--bg-dark); color: var(--color-white); }
 
 /* الزر — مثل زر DOWNLOAD */
 .btn {
@@ -276,13 +277,13 @@ a { color: inherit; text-decoration: none; }
 .btn:hover { opacity: .9; }
 .btn:active { scale: .97; }                       /* press feedback (animate, 2026-12-17) */
 @media (prefers-reduced-motion: reduce) { .btn:active { scale: none; } }
-.btn-primary { background: var(--brand-green); color: #fff; }
-.btn-magenta { background: var(--brand-magenta); color: #fff; }
+.btn-primary { background: var(--brand-green); color: var(--color-white); }
+.btn-magenta { background: var(--brand-magenta); color: var(--color-white); }
 
 /* صندوق الإحصائية — خلفية منت + أرقام ماجنتا (من التقرير) */
 .stat-box {
   background: var(--bg-mint);
-  color: #fff;
+  color: var(--color-white);
   border-radius: var(--radius-md);
   padding: var(--space-6);
   font-family: var(--font-en);
@@ -304,4 +305,4 @@ a { color: inherit; text-decoration: none; }
 .text-charcoal { color: var(--brand-charcoal); }
 .bg-mint   { background: var(--brand-mint); }
 .bg-light  { background: var(--bg-light); }
-.bg-dark   { background: var(--bg-dark); color:#fff; }
+.bg-dark   { background: var(--bg-dark); color:var(--color-white); }

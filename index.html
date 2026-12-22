@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Impact Report 2026 | Queen Rania Foundation</title>
   <meta name="description" content="The Queen Rania Foundation 2026 Impact Report: evidence, early literacy and learning for every child.">
-  <link rel="stylesheet" href="css/design-system.css?v=2026-12-17h">
-  <link rel="stylesheet" href="css/site.css?v=2026-12-17h">
+  <link rel="stylesheet" href="css/design-system.css?v=2026-12-22p">
+  <link rel="stylesheet" href="css/site.css?v=2026-12-22p">
   <!-- Mark that JS runs, so [data-reveal] elements can start hidden (no flash before GSAP) -->
   <script>document.documentElement.classList.add('js', 'to-top-js');
     /* Safety net: if main.js never finished setting up (file failed to load, or an error), show everything. */
@@ -16,7 +16,7 @@
   <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollToPlugin.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js"></script>
-  <script defer src="js/main.js?v=2026-12-17h"></script>
+  <script defer src="js/main.js?v=2026-12-22p"></script>
 </head>
 <body>
 
@@ -30,17 +30,14 @@
       </a>
 
       <nav class="site-header__actions" aria-label="Site tools">
-        <!-- Language switch, as augustinusfonden.dk (owner, 2026-12-17): two short labels side by side; the current
-             one is full strength and not a link, the other is dimmed and brightens on hover. -->
-        <!-- Language menu (owner's reference, 2026-12-17): a native <details> dropdown, so it opens and closes without JS too. -->
-        <details class="lang-menu">
-          <summary class="lang-menu__toggle"><img class="lang-menu__flag" src="images/flag-gb.svg" alt="" width="28" height="28"><span class="visually-hidden">Language: English</span><svg class="lang-menu__chevron" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></summary>
-          <ul class="lang-menu__list" aria-label="Choose a language">
-            <!-- TODO: the Arabic page doesn't exist yet: this link opens ar/ (not found until it's built). -->
-            <li><a class="lang-menu__item" href="ar/" hreflang="ar"><img class="lang-menu__flag" src="images/flag-jo.svg" alt="" width="28" height="28"><span lang="ar">العربية</span></a></li>
-            <li><span class="lang-menu__item" aria-current="true" lang="en"><img class="lang-menu__flag" src="images/flag-gb.svg" alt="" width="28" height="28">English</span></li>
-          </ul>
-        </details>
+        <!-- Language switch (owner, 2026-12-22): plain "EN | ع". The current language is green, bold and not a link;
+             the other one is a link to its page. -->
+        <div class="lang-switch" role="group" aria-label="Language">
+          <span class="lang-switch__item" aria-current="true" lang="en"><span aria-hidden="true">EN</span><span class="visually-hidden">English (current language)</span></span>
+          <span class="lang-switch__sep" aria-hidden="true"></span>
+          <!-- TODO: the Arabic page doesn't exist yet: this link opens ar/ (not found until it's built). -->
+          <a class="lang-switch__item" href="ar/" hreflang="ar" lang="ar" aria-label="العربية"><span aria-hidden="true">ع</span></a>
+        </div>
         <!-- The full report PDF (owner's content/2026 Impact Report v2.pdf, copied to downloads/; 133 MB). Phones/tablets (≤880px): icon only, the label stays for screen readers. -->
         <a class="btn btn-primary btn--download" href="downloads/QRF-Impact-Report-2026.pdf" download="QRF-Impact-Report-2026.pdf" type="application/pdf">
           <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21.01 15v1.19c0 1.68 0 2.52-.33 3.16a3 3 0 0 1-1.31 1.31c-.64.33-1.48.33-3.16.33H7.81c-1.68 0-2.52 0-3.16-.33a3 3 0 0 1-1.31-1.31C3.01 18.71 3.01 17.87 3.01 16.19V15M7.04 9.73l4.97 4.52 4.97-4.52M12.01 14.25V3.01"/></svg>
@@ -176,18 +173,15 @@
       <div class="ceo__track">
         <div class="ceo__backdrop">
 
-          <!-- Artwork, right side, in three layers (viewBox = the design's x 612–1920 strip) -->
+          <!-- Artwork, right side, in three layers: back (dots + teal wave), headshot, front (white wave + red line) (viewBox = the design's x 612–1920 strip) -->
           <div class="ceo__art">
             <svg class="ceo__art-back" viewBox="612 0 1308 1080" aria-hidden="true" focusable="false">
               <image href="images/ceo/halftone-coral-2x.webp" x="1090.5" y="257" width="829.5" height="823"/>
               <path d="M689.1,1080s206-178,286-245.7,282-271.7,529-203.7c190,60,345.8,90,415.9,18v431.3H689.1" fill="#46c0b9"/>
             </svg>
-            <picture class="ceo__photo">
-              <source type="image/webp" srcset="images/ceo/bassem-saad-864.webp 864w, images/ceo/bassem-saad-1728.webp 1728w"
-                      sizes="(max-width: 880px) 70vw, 45vw">
-              <img src="images/ceo/bassem-saad-864.webp" width="864" height="940" decoding="async"
-                   alt="Bassem Saad, CEO of the Queen Rania Foundation, smiling, in a navy suit and red tie">
-            </picture>
+            <!-- Round headshot (owner's images/ceo/baseem.png, 451×451, transparent corners), sitting on the teal wave as in the owner's reference -->
+            <img class="ceo__photo" src="images/ceo/bassem-saad-circle.webp" width="451" height="451" decoding="async"
+                 alt="Bassem Saad, CEO of the Queen Rania Foundation, smiling, in a navy suit and red tie">
             <svg class="ceo__art-front" viewBox="612 0 1308 1080" fill="none" aria-hidden="true" focusable="false">
               <path d="M798.4,1080s162-202.4,353.3-206.4c64.7-2,135.3,4.7,292,56.7,54,14.7,254.2,76.4,395.8,15.6,32.9-14.7,72.4-38.9,80.5-47.6v181.8H798.4" fill="#fff"/>
               <path class="deco-line" d="M612.4,1080s110.2-160.6,259.1-206.7c46.7-13.3,118.3-42.5,416.7,47.1,274.4,81.4,494.1,72.6,634.9-126.3" stroke="#e54460"/>

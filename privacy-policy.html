@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy | Impact Report 2026 | Queen Rania Foundation</title>
   <meta name="description" content="How the Queen Rania Foundation collects, uses and protects your personal information.">
-  <link rel="stylesheet" href="css/design-system.css?v=2026-12-17h">
-  <link rel="stylesheet" href="css/site.css?v=2026-12-17h">
+  <link rel="stylesheet" href="css/design-system.css?v=2026-12-22p">
+  <link rel="stylesheet" href="css/site.css?v=2026-12-22p">
   
   <!-- Back-to-top starts hidden when JS runs (no GSAP on this page, so no .js class) -->
   <script>document.documentElement.classList.add('to-top-js');</script>
-  <script defer src="js/main.js?v=2026-12-17h"></script>
+  <script defer src="js/main.js?v=2026-12-22p"></script>
 </head>
 <body>
 
@@ -24,17 +24,14 @@
       </a>
 
       <nav class="site-header__actions" aria-label="Site tools">
-        <!-- Language switch, as augustinusfonden.dk (owner, 2026-12-17): two short labels side by side; the current
-             one is full strength and not a link, the other is dimmed and brightens on hover. -->
-        <!-- Language menu (owner's reference, 2026-12-17): a native <details> dropdown, so it opens and closes without JS too. -->
-        <details class="lang-menu">
-          <summary class="lang-menu__toggle"><img class="lang-menu__flag" src="images/flag-gb.svg" alt="" width="28" height="28"><span class="visually-hidden">Language: English</span><svg class="lang-menu__chevron" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></summary>
-          <ul class="lang-menu__list" aria-label="Choose a language">
-            <!-- TODO: the Arabic page doesn't exist yet: this link opens ar/ (not found until it's built). -->
-            <li><a class="lang-menu__item" href="ar/" hreflang="ar"><img class="lang-menu__flag" src="images/flag-jo.svg" alt="" width="28" height="28"><span lang="ar">العربية</span></a></li>
-            <li><span class="lang-menu__item" aria-current="true" lang="en"><img class="lang-menu__flag" src="images/flag-gb.svg" alt="" width="28" height="28">English</span></li>
-          </ul>
-        </details>
+        <!-- Language switch (owner, 2026-12-22): plain "EN | ع". The current language is green, bold and not a link;
+             the other one is a link to its page. -->
+        <div class="lang-switch" role="group" aria-label="Language">
+          <span class="lang-switch__item" aria-current="true" lang="en"><span aria-hidden="true">EN</span><span class="visually-hidden">English (current language)</span></span>
+          <span class="lang-switch__sep" aria-hidden="true"></span>
+          
+          <a class="lang-switch__item" href="ar/privacy-policy.html" hreflang="ar" lang="ar" aria-label="العربية"><span aria-hidden="true">ع</span></a>
+        </div>
         <!-- The full report PDF (owner's content/2026 Impact Report v2.pdf, copied to downloads/; 133 MB). Phones/tablets (≤880px): icon only, the label stays for screen readers. -->
         <a class="btn btn-primary btn--download" href="downloads/QRF-Impact-Report-2026.pdf" download="QRF-Impact-Report-2026.pdf" type="application/pdf">
           <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21.01 15v1.19c0 1.68 0 2.52-.33 3.16a3 3 0 0 1-1.31 1.31c-.64.33-1.48.33-3.16.33H7.81c-1.68 0-2.52 0-3.16-.33a3 3 0 0 1-1.31-1.31C3.01 18.71 3.01 17.87 3.01 16.19V15M7.04 9.73l4.97 4.52 4.97-4.52M12.01 14.25V3.01"/></svg>
@@ -65,13 +62,13 @@
           <li><strong>Phone:</strong> <bdi>+962 (0) 6401 6464</bdi></li>
           <li><strong>Address:</strong> Queen Rania Foundation for Education and Development, Mohammad Saad Al-Batayneh Street, P.O. Box 140141, Amman, Jordan 11814</li>
         </ul>
-        <h3>About Us</h3>
+        <h2>About Us</h2>
         <p>Her Majesty Queen Rania Al Abdullah launched the Foundation in 2013. The Foundation aspires to become the leading reference for education affairs in Jordan and the Arab world, and to serve as an incubator for new ideas and initiatives in the education sector. It is a registered association in the Hashemite Kingdom of Jordan, with national (registration) number <strong>2013011100066</strong>.</p>
         <p>The Queen Rania Foundation’s London branch was established in 2016 and serves as the focal point for the Foundation’s global activities. It is registered as a charity under registration number <strong>1169190</strong>.</p>
-        <h3>Why Do We Collect Information?</h3>
+        <h2>Why Do We Collect Information?</h2>
         <p>We consider you a very important member of our community. We want to maintain a good relationship with you, through which you can actively and meaningfully contribute to improving the quality of education in Jordan and throughout the Arab world.</p>
         <p>We therefore want to make sure that we send you only information that is relevant to you. We also carefully assess the cost of everything we do. Collecting information about you enables us to identify the most efficient and effective ways to deliver the important messages you want to hear.</p>
-        <h3>When Do We Collect Information?</h3>
+        <h2>When Do We Collect Information?</h2>
         <p>We collect information whenever you interact with us. The type and amount of information we collect, and how we use it, depend on why you provide it. For example, we may collect information when you:</p>
         <ul>
           <li>Make a donation to the Queen Rania Foundation.</li>
@@ -84,7 +81,7 @@
           <li>Apply for a job with us.</li>
           <li>Contact us or otherwise interact with us in any way not listed above.</li>
         </ul>
-        <h3>What Information Do We Collect?</h3>
+        <h2>What Information Do We Collect?</h2>
         <p>The information we collect through the activities described above may include, but is not limited to:</p>
         <ul>
           <li>Your title, name, address, telephone number, mobile number, email address, and preferred method of contact for future communications.</li>
@@ -102,17 +99,17 @@
           <li>Any other details you provide to us, including your reasons for supporting us.</li>
           <li>The only circumstance in which we may collect sensitive data is when you apply for a job with us. In that case, we may collect information about race, religious beliefs, or sexual orientation. This information is used solely to monitor equal opportunities. We may also collect information about criminal convictions where appropriate to the nature of the role and where the law permits us to do so.</li>
         </ul>
-        <h3>How Do We Collect Information About You?</h3>
+        <h2>How Do We Collect Information About You?</h2>
         <p>We use different methods to collect data from and about you, including:</p>
-        <h4>Direct Interactions</h4>
+        <h3>Direct Interactions</h3>
         <p>We obtain information directly from you, for example, when you make a donation, apply for a job, or subscribe to receive information from us.</p>
-        <h4>Automated Interactions</h4>
+        <h3>Automated Interactions</h3>
         <p>We save the data you enter when completing our online forms.</p>
         <p>If you complete our online forms, we will save the information you provide. If we send you an email, we collect information about whether you opened it, clicked on a link, or visited our website. This helps us understand which parts of our digital communications are effective and which are not.</p>
-        <h4>Cookies</h4>
+        <h3>Cookies</h3>
         <p>We also use cookies. Accepting cookies on our websites helps us track activity. If you do not want cookies, you can configure your browser settings to notify you when cookies are being placed and then choose to reject them.</p>
         <p>Please note that if you disable or reject cookies, some parts of our websites may not function properly. Please read our Cookie Policy for more information. We rely on consent as the legal basis for using cookies, and you may withdraw your consent at any time.</p>
-        <h3>How We Use Your Information</h3>
+        <h2>How We Use Your Information</h2>
         <p>We collect your data for a number of reasons, including to:</p>
         <ul>
           <li>Provide the services you request.</li>
@@ -125,13 +122,13 @@
           <li>Understand how we can improve our services or information.</li>
         </ul>
         <p>We understand that the way we communicate with you is a personal matter. If you do not want us to contact you for all or some of the purposes listed above, please email us at <a href="mailto:info@qrf.org">info@qrf.org</a>.</p>
-        <h3>Who Do We Share Your Data With?</h3>
+        <h2>Who Do We Share Your Data With?</h2>
         <p>Most donor-related activities are managed within the Foundation. However, we sometimes use external suppliers to help us with certain activities, such as mailing services to distribute our annual impact magazine or external IT specialists to help maintain our IT system.</p>
         <p>When we need to share personal data with these third parties, we share only the information necessary. We always have agreements in place to ensure that third parties provide their services in accordance with the Foundation’s strict instructions. Specifically, they must maintain the confidentiality and security of the data, use it only for the agreed purposes, retain it only for as long as necessary, and then dispose of it.</p>
         <p>We never provide your data to anyone without your consent.</p>
         <p>We do not sell your personal data to third parties, nor do we allow any third party to use or retain your data after receiving it.</p>
         <p>We do not exchange data with any other organisation.</p>
-        <h3>Legal Basis for Processing Your Data</h3>
+        <h2>Legal Basis for Processing Your Data</h2>
         <p>All our uses of personal data comply with Jordanian law. However, we aim to meet the highest standards, so our policies and procedures are aligned with European Union regulations, which require us to process data only when there is a valid reason to do so.</p>
         <p>In most cases, we will use your personal data in the following circumstances:</p>
         <ul>
@@ -139,7 +136,7 @@
           <li><strong>When we have your consent</strong> as the legal basis for processing your personal data. We rely on consent for the use of cookies and in relation to sending emails or text messages (and sometimes making telephone calls) as part of direct marketing communications for fundraising, campaigns, and events, as detailed in Section Five below. You may withdraw your consent to marketing at any time by contacting us at <a href="mailto:info@qrf.org">info@qrf.org</a>.</li>
         </ul>
         <p>Where the Queen Rania Foundation relies on this legal basis, it takes only the minimum steps necessary to process the relevant personal data in pursuit of the Foundation’s legitimate interests, which it carefully assesses from time to time.</p>
-        <h3>Communications</h3>
+        <h2>Communications</h2>
         <p>If you subscribe to the Queen Rania Foundation’s newsletter, we will keep you informed about the latest news and developments relating to our work. The newsletter may include information about the following (the examples below are not exhaustive):</p>
         <ul>
           <li>Fundraising activities.</li>
@@ -150,14 +147,14 @@
           <li>Work opportunities with the Foundation.</li>
         </ul>
         <p>We will not contact you unless you subscribe to the Foundation’s newsletter. You can always stop these communications by telephone, email, or post by exercising your right to unsubscribe from the newsletter. We will not send you any other communications apart from the newsletter, if you are subscribed.</p>
-        <h3>How Do We Keep Your Data Secure?</h3>
+        <h2>How Do We Keep Your Data Secure?</h2>
         <p>We have appropriate controls in place to protect your personal data.</p>
-        <h4>Digital Data</h4>
+        <h3>Digital Data</h3>
         <ul>
           <li>Your personal data is stored on a secure cloud-based server outside the Foundation.</li>
           <li>Our online forms are always encrypted, and our network is protected and routinely monitored.</li>
         </ul>
-        <h4>Physical Data</h4>
+        <h3>Physical Data</h3>
         <ul>
           <li>Access to our offices is restricted to people with a designated access card or those admitted through reception.</li>
           <li>Donor records are kept in a locked cabinet. Access is limited to employees whose roles require access to your data and who have been trained to handle data securely.</li>
@@ -165,18 +162,18 @@
         </ul>
         <p>When we use external companies to collect or process personal data on our behalf, we carry out due diligence before working with them and sign contracts setting out our expectations and requirements, including the secure storage and use of your data.</p>
         <p>Our website may occasionally contain links to third-party websites. If you click a link to any of these websites, please be aware that they have their own privacy policies, and we accept no responsibility or liability for those policies.</p>
-        <h3>Updating Your Information</h3>
+        <h2>Updating Your Information</h2>
         <p>We would appreciate it if you kept us informed of any updates, particularly if your circumstances change or if you wish to change the way we contact you. Please contact us:</p>
         <ul>
           <li><strong>Email:</strong> <a href="mailto:info@qrf.org">info@qrf.org</a></li>
           <li><strong>Phone:</strong> <bdi>+962 (0) 6401 6464</bdi></li>
         </ul>
-        <h3>Data Retention Period</h3>
+        <h2>Data Retention Period</h2>
         <p>We will retain your personal data only for as long as necessary. For example, Gift Aid records are retained for four years. If you ask us to stop sending you communications, we will retain a record of your contact details and the information necessary to ensure that we comply with your request.</p>
         <p>To determine how long to retain your data, we consider the category of data and the reason for collecting and processing it, including whether that reason still applies and whether you are an active donor.</p>
         <p>When determining the appropriate retention period for personal data, we take into account the amount, nature, and sensitivity of the personal data; the potential risk of harm from unauthorised use or disclosure; the purposes for which we process the personal data and whether those purposes can be achieved by other means; and applicable legal requirements.</p>
         <p>If you are a UK resident, you can register your details with the <strong>Fundraising Preference Service</strong> if you wish to tell us, through the fundraising regulator, that you do not want to be contacted about donations, campaigns, and events. If you wish to stop telephone marketing, you can also register with the <strong>Telephone Preference Service</strong>.</p>
-        <h3>Your Rights</h3>
+        <h2>Your Rights</h2>
         <p>European Union data protection laws provide you with various rights in relation to your personal data. Although the Queen Rania Foundation is based outside the European Union, we aim to meet the highest standards. European and UK privacy laws give you certain rights in relation to the data we hold about you. These rights are summarised below:</p>
         <ul>
           <li>Subject to certain exceptions, you have the right to obtain a copy of the personal data we hold about you. We may charge a reasonable fee for any additional copies after the first, based on our administrative costs. If you provided the data to us, you have the right to receive an electronic copy and transmit it to whoever you choose.</li>
@@ -188,9 +185,9 @@
         </ul>
         <p>To protect you and others, we may ask you to prove your identity before exercising the rights listed above.</p>
         <p>If you are not satisfied with the way we handle your personal data, you have the right to lodge a complaint with your local data protection authority, which in the UK is the <strong>Information Commissioner’s Office (ICO)</strong>. You can contact the ICO through its website (<a href="https://ico.org.uk/" target="_blank" rel="noopener">ico.org.uk</a>) or by telephone on <strong><bdi>0303 123 1113</bdi></strong>.</p>
-        <h3>Changes to This Policy</h3>
+        <h2>Changes to This Policy</h2>
         <p>This policy was last updated in September 2019 and will be reviewed every 12 months. It may be amended or updated at any time to reflect changes in data protection law or other legislation. Any subsequent updates to the policy will be published on this page.</p>
-        <h3>Complaints</h3>
+        <h2>Complaints</h2>
         <p>Complaints tell us when you are dissatisfied with the services we provide and give us an opportunity to put things right and make any necessary changes.</p>
         <p>You can submit a complaint by post, email, or telephone. You can contact us at:</p>
         <ul>
@@ -198,10 +195,10 @@
           <li><strong>Phone:</strong> <bdi>+962 (0) 6401 6464</bdi></li>
           <li><strong>Address:</strong> Queen Rania Foundation for Education and Development, King Abdullah II Street, Building No. 300, P.O. Box 140141, Amman, Jordan 11814</li>
         </ul>
-        <h3>Complaints Procedure</h3>
-        <h4>Stage One</h4>
+        <h2>Complaints Procedure</h2>
+        <h3>Stage One</h3>
         <p>Please contact us by post, email, or telephone and provide details of your complaint. A member of staff will deal with your complaint promptly, and we will inform you of the outcome within <strong>five working days</strong>.</p>
-        <h4>Stage Two</h4>
+        <h3>Stage Two</h3>
         <p>If you are not satisfied with the outcome of your complaint, please contact the Deputy Chief Executive Officer. They will oversee an investigation into your complaint, including checking that our procedures have been followed and reviewing the outcome you received at Stage One.</p>
         <p>You will be notified of their decision in writing within <strong>ten working days</strong>.</p>
         </div>
